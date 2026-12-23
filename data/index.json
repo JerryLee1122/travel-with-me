@@ -1,0 +1,5 @@
+{
+  "trips": ["italy"],
+  "guides": ["verona", "dolomites", "venice", "florence", "pisa", "milan"],
+  "works": ["uffizi", "accademia", "medici", "santa-croce", "signoria", "duomo-firenze", "battistero", "bargello", "last-supper", "duomo-milano"]
+}

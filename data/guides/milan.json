@@ -1,0 +1,114 @@
+{
+  "id": "milan",
+  "checked": "2026-12-23",
+  "name": "米蘭",
+  "places": [
+    {
+      "id": "last-supper", "name": "感恩聖母堂與《最後的晚餐》", "localName": "Santa Maria delle Grazie / Cenacolo Vinciano",
+      "lat": 45.4660, "lng": 9.1710, "radius": 90, "mapQuery": "Cenacolo Vinciano, Milano",
+      "image": "images/milan/grazie.jpg",
+      "headline": "世界名畫，畫在修士的餐廳牆上",
+      "why": ["達文西沒有把《最後的晚餐》畫在畫布上，而是直接畫在修道院餐廳的牆上。修士每天吃飯，就像和耶穌同桌。", "它能留到今天幾乎是奇蹟。拿破崙的士兵把這裡當馬廄，1943 年炸彈又炸垮了餐廳，只有這面用沙包保護的牆還站著。"],
+      "info": [
+        { "label": "入場", "text": "一定要預約，每梯次只有 15 分鐘。請提早 30 分鐘帶護照報到，大包包要寄放" }
+      ],
+      "links": [{ "label": "官網", "url": "https://cenacolovinciano.org/en/" }],
+      "tip": "排隊時先看完下面的介紹。15 分鐘很短，進去後請先用眼睛看，最後兩分鐘再拍照。"
+    },
+    {
+      "id": "piazza-duomo", "name": "米蘭大教堂廣場", "localName": "Piazza del Duomo",
+      "lat": 45.4641, "lng": 9.1893, "radius": 60, "mapQuery": "Piazza del Duomo, Milano",
+      "image": "images/milan/piazza-duomo.jpg",
+      "headline": "米蘭所有的路，都從這裡出發",
+      "why": ["看米蘭的地圖，街道像樹的年輪一樣一圈一圈往外擴，圓心就是這座廣場。", "騎馬的人是義大利統一後的第一位國王艾曼紐二世，旁邊那條華麗的拱廊也是用他的名字命名。"],
+      "highlights": [
+        { "title": "數一數尖塔", "image": "images/milan/spot-madonnina2.jpg", "text": "大教堂有 135 根尖塔，最高的那根頂端站著金色的聖母像「Madonnina」。米蘭人說，看得到她，就算到家了。" }
+      ],
+      "tip": "早上光線較柔和、人也少，先拍全家福。有人要塞手環或玉米給你，搖搖頭走開就好。"
+    },
+    {
+      "id": "duomo-milano", "name": "米蘭主教座堂", "localName": "Duomo di Milano",
+      "lat": 45.46417, "lng": 9.19165, "radius": 60, "mapQuery": "Duomo di Milano",
+      "image": "images/milan/duomo-milano.jpg",
+      "headline": "一間蓋了快六百年的教堂",
+      "why": ["1386 年動工，最後一扇門 1965 年才裝好。所以米蘭人形容一件事拖很久，就會說「像蓋大教堂一樣」。", "全身都是粉白色大理石，外加三千多座雕像。當年石頭從湖區沿運河運來，船上寫著 AUF 就能免稅，後來義大利人就用「a ufo」表示「不用付錢」。"],
+      "highlights": [
+        { "title": "彩色玻璃的圖書館", "image": "images/milan/spot-glass.jpg", "text": "大片花窗把聖經故事畫成一格一格，像巨大的漫畫。晴天時，光線會在石柱上染出顏色。" },
+        { "title": "天花板上的紅色小燈", "photo": "Duomo Milano Santo Chiodo nivola", "text": "祭壇上方高處有一盞紅燈，標示著珍貴的聖釘，傳說是釘耶穌十字架的釘子之一。每年 9 月，主教會搭一座像雲朵的升降機上去取下來。" },
+        { "title": "地上的太陽鐘", "image": "images/milan/spot-sunbeam.jpg", "text": "靠近入口的地板有一條銅線和星座圖案。中午時，陽光會從屋頂的小洞射進來，落在線上，以前全城的時鐘都靠它校正。" }
+      ],
+      "info": [
+        { "label": "提醒", "text": "請先買好線上票，現場只排安檢" },
+        { "label": "廁所", "text": "教堂裡沒有廁所，先在外面或隔壁博物館解決" }
+      ],
+      "links": [{ "label": "官網", "url": "https://www.duomomilano.it/en/" }],
+      "tip": "進門後先站在中央走道抬頭看，52 根石柱就像走進一座石頭森林。"
+    },
+    {
+      "id": "galleria", "name": "艾曼紐二世拱廊", "localName": "Galleria Vittorio Emanuele II",
+      "lat": 45.46556, "lng": 9.19, "radius": 60, "mapQuery": "Galleria Vittorio Emanuele II, Milano",
+      "image": "images/milan/galleria.jpg",
+      "headline": "踩著公牛轉三圈，全米蘭最忙的地板",
+      "why": ["1877 年完工的玻璃拱廊，是今天所有購物中心的老祖先，米蘭人叫它「米蘭的客廳」。", "設計師門戈尼忙了十幾年，卻在正式落成前幾天，從鷹架上掉下來過世，沒能看到大家為它歡呼。"],
+      "highlights": [
+        { "title": "可憐的都靈公牛", "image": "images/milan/bull.jpg", "text": "中央八角廳的地板上，有代表都靈的公牛馬賽克。傳說用右腳跟踩在牛的重要部位，轉三圈就有好運。因為太多人轉，那裡已經磨出一個洞，常常要修補。" },
+        { "title": "四座城市的徽章", "image": "images/milan/spot-lily.jpg", "text": "地上還有米蘭的紅十字、羅馬的母狼和佛羅倫斯的百合花。去過佛羅倫斯的話，找找看百合在哪裡。" },
+        { "title": "Prada 的第一間店", "photo": "Prada Galleria Vittorio Emanuele II first store", "text": "1913 年，Prada 就在這裡開了第一間店，賣的是皮箱和旅行用品。" }
+      ],
+      "tip": "小朋友轉圈時，請大人在旁邊看好包包，這裡是扒手的熱門地點。"
+    },
+    {
+      "id": "rinascente", "name": "文藝復興百貨", "localName": "Rinascente Milano",
+      "lat": 45.46496, "lng": 9.19191, "radius": 35, "mapQuery": "Rinascente, Piazza del Duomo, Milano",
+      "headline": "邊吃午餐，邊和大教堂的尖塔對看",
+      "why": ["1917 年，詩人鄧南遮替這家百貨取名「Rinascente」，意思是「重生」。沒想到隔年就發生大火，它真的從灰燼裡重生了一次。", "七樓美食區的露台幾乎貼著大教堂屋頂，不用爬樓梯也能近看尖塔和雕像。"],
+      "highlights": [
+        { "title": "免費的屋頂等級風景", "text": "沒有登大教堂屋頂的話，這裡就是最好的替代方案。露台座位搶手，先派人佔位。" }
+      ],
+      "tip": "百貨的廁所乾淨又好找，出發回飯店前可以先來。"
+    },
+    {
+      "id": "leonardo-museum", "name": "達文西國家科技博物館", "localName": "Museo Nazionale Scienza e Tecnologia Leonardo da Vinci",
+      "lat": 45.46302, "lng": 9.17124, "radius": 90, "mapQuery": "Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "image": "images/milan/leonardo-museum.jpg",
+      "headline": "早上看達文西的畫，下午看他的發明",
+      "why": ["達文西寫求職信給米蘭公爵時，先列了一大串會做的武器和橋樑，最後才輕描淡寫說自己也會畫畫。這裡展出的，就是他沒說大話的證據。", "義大利最大的科技博物館，除了依手稿做成的機器模型，還有真正的火車、飛機和船。"],
+      "highlights": [
+        { "title": "一整艘潛水艇", "image": "images/milan/spot-toti.jpg", "text": "館外停著 1960 年代的潛水艇 Enrico Toti 號。進去參觀要另外預約，但在外面看就很震撼。" }
+      ],
+      "info": [{ "label": "提醒", "text": "這是備選景點，離《最後的晚餐》走路約 5–10 分鐘" }],
+      "tip": "有小朋友同行的話，看完《最後的晚餐》順路過來最方便。"
+    }
+  ],
+  "dishes": [
+    {
+      "name": "炸披薩餃", "localName": "Panzerotto",
+      "text": "麵包口袋裡包著番茄和會牽絲的起司，現炸現吃。小心第一口會很燙，先讓熱氣散掉。",
+      "shops": [
+        { "name": "Panzerotti Luini", "address": "Via Santa Radegonda 16", "mapQuery": "Luini Panzerotti, Via Santa Radegonda 16, Milano", "note": "就在大教堂後面，家族烘焙事業從 1888 年開始。隊伍很長但移動很快，適合街邊午餐。" }
+      ]
+    },
+    {
+      "name": "番紅花燉飯", "localName": "Risotto alla Milanese",
+      "text": "金黃色的燉飯，顏色來自番紅花。傳說 1574 年大教堂的玻璃工匠娶女兒時，徒弟惡作劇把染玻璃的番紅花加進飯裡，結果大家搶著吃。",
+      "shops": [
+        { "name": "大教堂周邊餐館", "address": "Piazza del Duomo 一帶", "mapQuery": "risotto alla milanese, Piazza del Duomo, Milano", "note": "常和燉牛膝 Ossobuco 一起上桌，適合想坐下來好好吃的人。" }
+      ]
+    },
+    {
+      "name": "拱廊裡的老咖啡館", "localName": "Caffè e pasticceria",
+      "text": "在世界最漂亮的購物中心裡，喝一杯咖啡當作旅程的句點。",
+      "shops": [
+        { "name": "Marchesi 1824", "address": "艾曼紐二世拱廊，Prada 樓上", "mapQuery": "Pasticceria Marchesi 1824, Galleria Vittorio Emanuele II, Milano", "note": "「Prada 樓上百年名店」，薄荷綠的裝潢和蛋糕一樣漂亮，窗邊可以俯瞰拱廊。" },
+        { "name": "Rinascente 7 樓美食區", "address": "Piazza del Duomo", "mapQuery": "Rinascente Food Hall, Piazza del Duomo, Milano", "note": "露台正對大教堂尖塔。" }
+      ]
+    },
+    {
+      "name": "嘉年華脆片", "localName": "Chiacchiere",
+      "text": "撒滿糖粉的薄脆炸麵片，名字的意思是「聊天」，因為吃起來喀滋喀滋響。米蘭嘉年華比威尼斯晚四天結束。",
+      "shops": [
+        { "name": "街邊甜點店", "address": "大教堂周邊", "mapQuery": "chiacchiere pasticceria, Duomo, Milano", "note": "看到櫥窗裡像雪花堆的脆片就是它。" }
+      ]
+    }
+  ]
+}

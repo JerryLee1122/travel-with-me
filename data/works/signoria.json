@@ -1,0 +1,47 @@
+{
+"works": [
+  {
+    "id": "perseus", "title": "柏修斯與梅杜莎", "artist": "切利尼", "year": "1545–1554 年", "room": "傭兵涼廊",
+    "image": "images/florence/perseus.jpg", "width": 1280, "height": 1920,
+    "hook": "差點鑄壞，他把家裡的餐盤全丟進火爐",
+    "story": [
+      "切利尼想用青銅一次鑄出整座雕像，大家都說不可能。澆鑄當天爐子過熱、屋頂著火，他自己還發高燒，青銅卻開始凝固，眼看就要失敗。",
+      "他從床上跳起來，把家裡兩百多件錫製的碗盤全丟進爐子裡，金屬又流動了。雕像完成後，只有腳趾少了一點點。這個故事是他自己寫的，所以可能有一點吹牛。"
+    ],
+    "why": "它站在這裡是一種警告。剛奪回權力的麥第奇大公，借英雄砍下女妖的頭，告訴愛造反的市民：看清楚下場。梅杜莎的目光會把人變成石頭，而廣場上的大衛和其他雕像，剛好都是石頭。",
+    "details": [],
+    "ask": "走到雕像背後，看柏修斯的後腦勺。頭盔和頭髮之間藏著一張大鬍子的臉，有人說那是切利尼的自拍。",
+    "source": "https://en.wikipedia.org/wiki/Perseus_with_the_Head_of_Medusa"
+  },
+  {
+    "id": "sabine", "title": "擄掠薩賓婦女", "artist": "姜波隆那", "year": "1583 年", "room": "傭兵涼廊",
+    "image": "images/florence/sabine.jpg", "width": 1920, "height": 2880,
+    "hook": "三個人，一塊石頭，沒有接縫",
+    "story": [
+      "學院美術館裡的是石膏原型，這就是大理石完成品。年輕人抱起女子，腳邊的老人舉手擋住臉，不敢看。",
+      "三個人從同一塊四公尺高的大理石裡刻出來，重量全靠下面兩個男人撐住。算錯一點，整座就會斷。"
+    ],
+    "why": "這是第一批真正要你「繞著走」的大型雕像。每走一步，三個人的關係都會改變：有時是搶奪，有時像在跳舞。",
+    "details": [
+      { "id": "faces", "title": "手指真的壓進肉裡", "image": "images/florence/signoria-sabine-faces.jpg", "x": 60, "y": 39, "text": "看她抓住對方肩膀的手，還有男子抱著她的地方。石頭竟然看起來是軟的，皮膚會凹下去。" }
+    ],
+    "ask": "繞一圈找出你最喜歡的角度，再和學院美術館的石膏版放在一起比較。",
+    "source": "https://en.wikipedia.org/wiki/Abduction_of_a_Sabine_Woman"
+  },
+  {
+    "id": "neptune", "title": "海神噴泉", "artist": "阿曼納蒂", "year": "1560–1574 年", "room": "廣場，市政廳轉角",
+    "image": "images/florence/neptune.jpg", "width": 1920, "height": 1143,
+    "hook": "佛羅倫斯人替他取的綽號是「大白個兒」",
+    "story": [
+      "大公想用海神來宣傳自己的海軍，據說海神的臉還做得有點像他。但市民一點也不領情，看到又大又白的雕像，就叫他 Biancone，大白個兒。",
+      "還流傳一句話：「阿曼納蒂啊，你糟蹋了多好的一塊大理石！」不過他被笑了四百多年，還是站在全城最好的位置。"
+    ],
+    "why": "它是佛羅倫斯第一座大型公共噴泉，2019 年由費拉格慕出錢修復完成。傳說半夜滿月時，海神會活過來，在廣場上散步。",
+    "details": [
+      { "id": "horses", "title": "白馬和棕馬", "image": "images/florence/signoria-neptune-horses.jpg", "x": 50, "y": 74, "text": "拉車的馬有兩種顏色的大理石。旁邊黑亮的青銅水神姿勢輕鬆，很多人覺得，這些小配角其實比主角更好看。" }
+    ],
+    "ask": "海神腳邊藏著幾個小人物。你能找到幾個？",
+    "source": "https://en.wikipedia.org/wiki/Fountain_of_Neptune,_Florence"
+  }
+]
+}

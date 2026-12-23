@@ -1,0 +1,255 @@
+{
+  "id": "venice",
+  "checked": "2026-12-23",
+  "name": "威尼斯",
+  "places": [
+    {
+      "id": "santa-lucia", "name": "聖塔露西亞車站", "localName": "Venezia Santa Lucia",
+      "lat": 45.44083, "lng": 12.32083, "radius": 120, "mapQuery": "Stazione Venezia Santa Lucia",
+      "image": "images/venice/santa-lucia.jpg",
+      "headline": "走出車站，沒有馬路，只有運河",
+      "why": ["世界上很少有車站像這裡一樣。推開大門，階梯下面不是計程車和公車，而是大運河，計程車和公車都是船。", "車站的名字來自原本在這裡的聖塔露西亞教堂，為了蓋車站，教堂在 19 世紀被拆掉了，名字卻一直留著。"],
+      "highlights": [
+        { "title": "對岸那頂綠色大圓頂", "image": "images/venice/spot-sansimeone.jpg", "text": "正對面是聖西門小堂，圓頂幾乎和教堂本體一樣高。據說拿破崙看了開玩笑說：「我看過沒有圓頂的教堂，但第一次看到沒有教堂的圓頂。」" },
+        { "title": "整座城市站在木樁上", "text": "威尼斯的房子底下打了無數根木樁。泡在缺氧的泥裡，木頭不容易腐爛，就這樣撐了幾百年。" }
+      ],
+      "tip": "在台階上拍完「到威尼斯了」的合照再走。碼頭就在正前方，搭船前先確認方向。"
+    },
+    {
+      "id": "burano", "name": "布拉諾彩色島", "localName": "Burano",
+      "lat": 45.4854, "lng": 12.4167, "radius": 450, "mapQuery": "Tre Ponti, Burano",
+      "image": "images/venice/burano.jpg",
+      "headline": "漆成彩色，是為了在大霧裡找到家",
+      "why": ["潟湖的冬天常起大霧。傳說漁夫把房子漆成鮮豔的顏色，回航時遠遠就能認出自己家，不會走錯門。", "現在顏色還有規定，居民要重新粉刷得先向政府申請，不能想漆什麼就漆什麼。"],
+      "highlights": [
+        { "title": "三橋 Tre Ponti", "image": "images/venice/spot-treponti.jpg", "text": "這座木橋一次連接三個方向，站在上面能同時看到好幾排彩色房子，是全島最好拍的地方。" },
+        { "title": "全島最花的一間", "photo": "Casa di Bepi Burano", "text": "找找看 Casa di Bepi，牆上塗滿了三角形、圓形和方塊。以前的主人 Bepi 會在外牆放電影給鄰居小孩看，還一直替房子換新圖案。" },
+        { "title": "斜斜的鐘樓", "image": "images/venice/spot-burtower2.jpg", "text": "聖馬蒂諾教堂的鐘樓明顯歪一邊。過三天要去看比薩斜塔，先在這裡暖身。" },
+        { "title": "蕾絲的愛情傳說", "photo": "Burano lace museum merletto", "text": "傳說有個漁夫抵抗了海妖的歌聲，海妖佩服他，用尾巴拍起浪花，變成一片蕾絲頭紗送給新娘。島上女孩爭相模仿，布拉諾蕾絲就這樣誕生了。" }
+      ],
+      "tip": "這裡是有人居住的社區，拍照時別靠在人家的門窗上。離島前先上廁所，搭船要四十分鐘左右。"
+    },
+    {
+      "id": "murano", "name": "穆拉諾玻璃島", "localName": "Murano",
+      "lat": 45.4552, "lng": 12.3527, "radius": 600, "mapQuery": "Campo Santo Stefano, Murano",
+      "image": "images/venice/murano.jpg",
+      "headline": "會做玻璃的人，一輩子不准離開",
+      "why": ["1291 年，威尼斯政府把所有玻璃工坊搬到這座島，理由是怕火爐燒掉整座木造城市。另一個好處是，祕方比較好保密。", "玻璃師傅地位很高，女兒可以嫁給貴族，但代價是不能隨便離開。傳說逃走的人，會有刺客追到天涯海角。"],
+      "highlights": [
+        { "title": "藍色玻璃彗星", "photo": "Murano blue glass comet star Campo Santo Stefano", "text": "聖斯德望廣場的老鐘樓下，有一大叢炸開的藍色玻璃，像彗星撞上地面，是全島最受歡迎的拍照點。" },
+        { "title": "玻璃工匠街", "text": "沿著 Fondamenta dei Vetrai 走，兩邊都是玻璃店。看到 Vetro Artistico Murano 標章，才比較能確定是島上做的。" }
+      ],
+      "tip": "想買千花玻璃，小墜子和酒瓶塞最好帶。請店家用氣泡紙包好。"
+    },
+    {
+      "id": "sospiri", "name": "嘆息橋", "localName": "Ponte dei Sospiri",
+      "lat": 45.43406, "lng": 12.34086, "radius": 35, "mapQuery": "Ponte della Paglia, Venezia",
+      "image": "images/venice/sospiri.jpg",
+      "headline": "聽起來很浪漫，其實是通往監獄的橋",
+      "why": ["這座白色石橋連接總督宮的法庭和對面的監獄。犯人判刑後從這裡走過，透過小窗看威尼斯最後一眼，忍不住嘆一口氣。", "「嘆息橋」這個名字會紅，要感謝英國詩人拜倫。後來又多了一個傳說：情侶日落時搭貢多拉在橋下接吻，就會永遠相愛。"],
+      "highlights": [
+        { "title": "窗戶小得很故意", "image": "images/venice/spot-sospiri.jpg", "text": "看看橋上的石頭花格窗。從裡面往外，其實看不到多少風景，所以那口氣嘆得更有道理。" },
+        { "title": "最有名的逃犯", "text": "風流才子卡薩諾瓦曾被關在總督宮的屋頂牢房，1756 年從屋頂逃了出去，還把過程寫成了書。" }
+      ],
+      "tip": "站在麥稈橋（Ponte della Paglia）正中央拍最剛好。人很多，先拍完再聽故事。"
+    },
+    {
+      "id": "ducale", "name": "總督宮", "localName": "Palazzo Ducale",
+      "lat": 45.4337, "lng": 12.3405, "radius": 55, "mapQuery": "Palazzo Ducale, Venezia",
+      "image": "images/venice/ducale.jpg",
+      "headline": "一棟上下顛倒的宮殿",
+      "why": ["一般房子下面厚重、上面輕巧，總督宮剛好相反：下面是像蕾絲的拱廊，上面才是一大塊粉紅色牆面，看起來卻一點也不笨重。", "威尼斯共和國存在了一千年，總督就住在這裡。它敢蓋得這麼開放、不像碉堡，是因為大海就是最好的城牆。"],
+      "highlights": [
+        { "title": "數到兩根紅色柱子", "image": "images/venice/spot-loggia2.jpg", "text": "面向小廣場那側，二樓拱廊有兩根顏色偏紅的柱子。傳說死刑就是在這兩根柱子中間宣判的。" },
+        { "title": "轉角的石雕故事", "image": "images/venice/spot-adameve.jpg", "text": "靠嘆息橋的轉角刻著喝醉的諾亞，靠廣場的轉角則是亞當和夏娃。這是給不識字的人看的石頭繪本。" }
+      ],
+      "tip": "不進島上工廠參觀的話，光在外面拍照也很值得。從碼頭往回看，粉紅色牆面加鐘樓最好拍。"
+    },
+    {
+      "id": "campanile-marco", "name": "聖馬可鐘樓", "localName": "Campanile di San Marco",
+      "lat": 45.434, "lng": 12.339, "radius": 30, "mapQuery": "Campanile di San Marco, Venezia",
+      "image": "images/venice/campanile-marco.jpg",
+      "headline": "1902 年，它在早上突然整座垮掉",
+      "why": ["這座將近 99 公尺的鐘樓，在 1902 年 7 月 14 日早上塌成一堆磚頭。神奇的是沒有人死亡，據說只有管理員的貓不幸遇難。", "威尼斯人當晚就決定重建，而且要「原本怎麼樣、在哪裡，就照原樣」。1912 年新塔完工，就是你現在看到的這座。"],
+      "highlights": [
+        { "title": "伽利略在這裡推銷望遠鏡", "text": "1609 年，伽利略帶威尼斯總督登上舊鐘樓，用望遠鏡看遠方的船。對靠海吃飯的威尼斯來說，這是劃時代的軍事科技。" },
+        { "title": "上去之後找三樣東西", "image": "images/venice/spot-domes.jpg", "text": "找聖馬可教堂的五個圓頂、對岸的聖喬治島，還有安康聖母聖殿。奇怪的是，從塔上幾乎看不到運河，因為房子太密了。" }
+      ],
+      "info": [
+        { "label": "冬季開放", "text": "9:30 開始，約到 17:30" },
+        { "label": "預約", "text": "嘉年華期間人多，請先上官網預約時段" }
+      ],
+      "links": [{ "label": "官方購票", "url": "https://tickets.basilicasanmarco.it/" }],
+      "tip": "有電梯，長輩不用爬樓梯。塔頂風大，帽子和圍巾要抓好。"
+    },
+    {
+      "id": "piazza-marco", "name": "聖馬可廣場與時鐘塔", "localName": "Piazza San Marco",
+      "lat": 45.43389, "lng": 12.33806, "radius": 70, "mapQuery": "Piazza San Marco, Venezia",
+      "image": "images/venice/piazza-marco.jpg",
+      "headline": "歐洲最美的客廳，偶爾會淹水",
+      "why": ["據說拿破崙稱這裡是「歐洲最美的客廳」。在威尼斯，只有這座廣場夠格叫 Piazza，其他廣場都只能叫 Campo，也就是「田地」。", "它也是全城最低的地方之一，漲潮時水會從地下冒出來，客廳就變成游泳池。"],
+      "highlights": [
+        { "title": "會敲鐘的兩個青銅巨人", "image": "images/venice/clocktower.jpg", "text": "時鐘塔頂端站著一老一少兩個銅人。老的在整點前兩分鐘敲，年輕的在整點後兩分鐘敲，象徵過去和未來。藍底金色的大鐘除了時間，還有月亮和星座。" },
+        { "title": "別從兩根柱子中間走過", "image": "images/venice/spot-lion.jpg", "text": "靠海的小廣場有兩根大石柱，上面是飛獅和聖狄奧多。以前那裡是處決犯人的地方，迷信的威尼斯人到現在都會繞開。" },
+        { "title": "三間老咖啡館的較勁", "image": "images/venice/spot-quadri.jpg", "text": "花神（1720）、拉維納（1750）和誇德里（1775）隔著廣場對望。19 世紀奧地利統治時，愛國的威尼斯人去花神，奧地利軍官去誇德里，選咖啡館等於選邊站。" }
+      ],
+      "tip": "在咖啡館戶外座位遇到樂隊演奏，帳單通常會加收音樂費，坐下前先看菜單。"
+    },
+    {
+      "id": "basilica-marco", "name": "聖馬可大教堂", "localName": "Basilica di San Marco",
+      "lat": 45.43444, "lng": 12.33972, "radius": 45, "mapQuery": "Basilica di San Marco, Venezia",
+      "image": "images/venice/basilica-marco.jpg",
+      "headline": "蓋在一樁豬肉走私案上的教堂",
+      "why": ["西元 828 年，兩個威尼斯商人從埃及偷走聖馬可的遺體。為了騙過穆斯林海關，他們把遺體蓋在豬肉下面，檢查的人嫌惡地揮揮手，就放行了。", "威尼斯一夜之間有了頂級的守護聖人，於是蓋了這座教堂，又把一千年來從各地買來、搶來的寶物貼滿牆面。教堂內的金色馬賽克超過八千平方公尺。"],
+      "highlights": [
+        { "title": "四匹環遊世界的馬", "image": "images/venice/horses.jpg", "text": "大門上方的銅馬原本在君士坦丁堡，1204 年被威尼斯人搶來，1797 年又被拿破崙搶到巴黎，1815 年才回家。外面是複製品，真品在樓上的博物館。" },
+        { "title": "把走私現場畫在門口", "photo": "St Mark's Basilica facade mosaic theft of body of Saint Mark", "text": "看正面拱門上的馬賽克，最右邊那幅就畫著偷運遺體的故事。威尼斯人一點也不覺得丟臉。" }
+      ],
+      "tip": "想進去的話，衣服要遮住肩膀和膝蓋，大背包不能帶入。下午的光線會照亮正面的金色馬賽克。"
+    },
+    {
+      "id": "salute", "name": "安康聖母聖殿", "localName": "Santa Maria della Salute",
+      "lat": 45.43083, "lng": 12.33444, "radius": 80, "mapQuery": "Basilica di Santa Maria della Salute, Venezia",
+      "image": "images/venice/salute.jpg",
+      "headline": "一座城市寫給瘟疫的感謝狀",
+      "why": ["1630 年的大瘟疫帶走了威尼斯將近三分之一的人口。絕望的市民向聖母許願，只要瘟疫停止，就蓋一座教堂答謝。", "瘟疫真的停了，他們也沒賴帳。為了撐住這座巨大的白色教堂，據說在泥地裡打進了一百多萬根木樁。"],
+      "highlights": [
+        { "title": "圓頂旁的「貝殼捲」", "image": "images/venice/spot-volute.jpg", "text": "圓頂周圍一圈大大的漩渦石雕，威尼斯人叫它「大耳朵」。它不只好看，也幫忙撐住沉重的圓頂。" },
+        { "title": "每年 11 月 21 日的約定", "photo": "Festa della Salute Venezia ponte", "text": "快四百年來，威尼斯人每年都會在這一天，走過臨時搭起的浮橋來點蠟燭，感謝聖母。" }
+      ],
+      "tip": "台階是拍全家福的好地方。搭 2 歐元擺渡船過去的話，上船後請聽船夫安排坐好。"
+    },
+    {
+      "id": "acqua-alta", "name": "沉船書店", "localName": "Libreria Acqua Alta",
+      "lat": 45.4379, "lng": 12.3423, "radius": 40, "mapQuery": "Libreria Acqua Alta, Venezia",
+      "image": "images/venice/acqua-alta.jpg",
+      "headline": "淹水怎麼辦？把書放進船裡",
+      "why": ["店名的意思就是「漲潮」。這裡常常淹水，老闆乾脆把書放進貢多拉、浴缸和小船裡，水來了，書就浮起來。", "真的泡壞的書也沒有丟，被疊成後院的階梯。踩著百科全書往上走，可以看到一小段安靜的運河。"],
+      "highlights": [
+        { "title": "找店貓", "image": "images/venice/spot-cat.jpg", "text": "這裡的貓是真正的老闆，常常睡在書堆上。看就好，別吵醒牠們。" },
+        { "title": "書做的樓梯", "image": "images/venice/spot-books3.jpg", "text": "從後院的書梯往上站，背後就是運河，是店裡最熱門的拍照點，常常要排隊。" }
+      ],
+      "tip": "店裡走道很窄，人多請分批進去，背包抱在前面。"
+    },
+    {
+      "id": "rialto", "name": "里阿爾托橋", "localName": "Ponte di Rialto",
+      "lat": 45.438, "lng": 12.336, "radius": 60, "mapQuery": "Ponte di Rialto, Venezia",
+      "image": "images/venice/rialto.jpg",
+      "headline": "米開朗基羅輸給了一個叫「橋先生」的人",
+      "why": ["這裡以前的木橋燒過也垮過，有一次還是被看熱鬧的人群壓垮的。政府決定蓋石橋，連米開朗基羅都被列入設計人選。", "最後贏的是安東尼奧·達·龐特，他的姓剛好就是「橋」。很多人預言這麼大的單拱一定會塌，結果從 1591 年站到現在。"],
+      "highlights": [
+        { "title": "橋上有兩排商店", "photo": "Rialto bridge shops", "text": "這是少數可以在上面逛街的橋。店租當年就用來付維修費，很會做生意。" },
+        { "title": "中間拱門的風景", "image": "images/venice/spot-rialtoview.jpg", "text": "擠到橋的正中央往外看，就是大運河最經典的彎道。" }
+      ],
+      "tip": "橋上扒手多，請把手機和包包收在前面。想拍橋的全貌，走到橋下的河邊比較好。"
+    },
+    {
+      "id": "rialto-market", "name": "里阿爾托市場", "localName": "Mercato di Rialto",
+      "lat": 45.4398, "lng": 12.3348, "radius": 70, "mapQuery": "Mercato di Rialto, Venezia",
+      "image": "images/venice/spot-pescaria.jpg",
+      "headline": "威尼斯的廚房，已經開了九百年",
+      "why": ["市場從 11 世紀末就在這裡了。當年東方的香料和絲綢從這裡進入歐洲，莎士比亞《威尼斯商人》裡的人一見面就問：「里阿爾托有什麼消息？」", "現在它是當地人買魚買菜的地方。魚市場的拱廊柱子上，還刻著各種海鮮的圖案。"],
+      "highlights": [
+        { "title": "找找柱頭上的魚", "photo": "Pescheria Rialto capital fish carving", "text": "魚市場的石柱頂端雕了魚、螃蟹和章魚，不用翻譯也知道這裡在賣什麼。" },
+        { "title": "市場後面的小酒館", "image": "images/venice/spot-cicchetti.jpg", "text": "旁邊巷子裡有很多站著吃喝的小酒館 Bacaro，一杯酒配一口小點，是威尼斯人的下午茶。" }
+      ],
+      "info": [{ "label": "提醒", "text": "攤位大多中午過後就收攤，魚市場週日、週一通常休息。傍晚來就以小酒館為主。" }],
+      "tip": "從 Strada Nova 那側的聖索菲亞碼頭，可以搭 2 歐元的擺渡船過來。"
+    },
+    {
+      "id": "san-giorgio", "name": "聖喬治馬焦雷島", "localName": "San Giorgio Maggiore",
+      "lat": 45.4293, "lng": 12.3433, "radius": 170, "mapQuery": "Basilica di San Giorgio Maggiore, Venezia",
+      "image": "images/venice/san-giorgio.jpg",
+      "headline": "明信片上的威尼斯，是從這裡拍的",
+      "why": ["在聖馬可廣場看到的海上白色教堂，就是這裡。反過來站在島上，鐘樓、總督宮和安康聖母聖殿會排成一整排。", "教堂是文藝復興建築大師帕拉底歐設計的。他把古羅馬神殿的樣子「貼」到教堂正面，後來連美國白宮的風格都受到他影響。"],
+      "highlights": [
+        { "title": "一場斜著坐的最後晚餐", "image": "images/venice/spot-tintoretto.jpg", "text": "教堂內有丁托列多的《最後的晚餐》，桌子斜斜地衝進畫面深處，煙霧裡還有天使。在米蘭會看到達文西的版本，剛好可以比較。" },
+        { "title": "隱藏版觀景台", "image": "images/venice/spot-sgview.jpg", "text": "這裡的鐘樓也有電梯，隊伍通常比聖馬可鐘樓短很多，還能把聖馬可鐘樓一起拍進去。" }
+      ],
+      "tip": "15:00 以後光線會照在對岸建築上，最適合拍全景。"
+    },
+    {
+      "id": "zattere", "name": "札特雷水岸", "localName": "Zattere",
+      "lat": 45.4293, "lng": 12.3272, "radius": 200, "mapQuery": "Zattere, Venezia",
+      "headline": "威尼斯人曬太陽的地方",
+      "why": ["Zattere 是「木筏」的意思。以前從阿爾卑斯山砍下的木材會綁成木筏，順著河漂下來，在這裡上岸。多洛米蒂山區，就是木材的來源地之一。", "這條長長的水岸朝南，冬天也曬得到太陽。沒有聖馬可的人潮，只有散步的居民、狗和冰淇淋。"],
+      "highlights": [
+        { "title": "看大船經過", "photo": "Zattere Giudecca canal", "text": "對面是朱代卡島，中間的運河很寬，水上巴士、貨船和小船來來往往，坐著看就很有趣。" }
+      ],
+      "tip": "找張面向太陽的椅子讓長輩休息，再輪流走去學院橋，只要幾分鐘。"
+    },
+    {
+      "id": "ponte-accademia", "name": "學院橋", "localName": "Ponte dell'Accademia",
+      "lat": 45.43164, "lng": 12.32897, "radius": 60, "mapQuery": "Ponte dell'Accademia, Venezia",
+      "image": "images/venice/ponte-accademia.jpg",
+      "headline": "本來只是臨時橋，一用就是九十年",
+      "why": ["1933 年拆掉舊鐵橋時，先搭了一座木橋頂著用，打算以後再蓋正式的石橋。結果大家看習慣了，誰也不想換，後來就一直用木橋的樣子整修保留。", "站在橋上往東看，大運河兩側是宮殿，盡頭是安康聖母聖殿的白色圓頂。這就是威尼斯最經典的明信片角度。"],
+      "highlights": [
+        { "title": "隔壁藏著《維特魯威人》", "photo": "Vitruvian Man Leonardo", "text": "橋邊的學院美術館，收藏了達文西那張四隻手、四隻腳的人體比例圖。因為紙張怕光，平常很少展出。" }
+      ],
+      "tip": "日落前後半小時最美。先佔好東側欄杆的位置，再輪流拍。"
+    },
+    {
+      "id": "strada-nova", "name": "新街與聖索菲亞擺渡船", "localName": "Strada Nova",
+      "lat": 45.44133, "lng": 12.33401, "radius": 130, "mapQuery": "Traghetto Santa Sofia, Venezia",
+      "headline": "2 歐元的貢多拉，本地人也在搭",
+      "why": ["威尼斯的巷子像迷宮，這條街卻又寬又直，因為它是 19 世紀拆掉房子硬開出來的，要讓人從車站快速走到里阿爾托橋。", "旁邊的聖索菲亞碼頭有貢多拉擺渡船，幾分鐘就能過大運河。這不是觀光行程，而是當地人買菜的交通工具。"],
+      "highlights": [
+        { "title": "黃金宮就在旁邊", "image": "images/venice/spot-traghetto.jpg", "text": "碼頭附近的 Ca' d'Oro 意思是「黃金之家」，因為外牆以前真的貼過金箔。從水上看最漂亮。" }
+      ],
+      "tip": "嘉年華期間，這條街會有面具、飾品和甜點攤，適合慢慢逛。擺渡船傍晚就收班，請早點搭。"
+    },
+    {
+      "id": "milion", "name": "馬可波羅故居遺址", "localName": "Corte Seconda del Milion",
+      "lat": 45.43879, "lng": 12.33783, "radius": 35, "mapQuery": "Corte Seconda del Milion, Venezia",
+      "headline": "那個說了「一百萬個謊」的男人住在這裡",
+      "why": ["馬可波羅離家 24 年，回來時連親戚都認不出他。傳說他當場把破舊的外套縫線剪開，寶石滾了一地。", "他口述的東方見聞太驚人，紙做的錢、會燃燒的黑石頭，沒有人相信。據說因此有了「百萬先生」的外號，這個小庭院也就叫做「百萬庭院」。"],
+      "highlights": [
+        { "title": "找到拱門和石牌", "image": "images/venice/spot-milion.jpg", "text": "房子早就燒掉了，現在庭院裡還留著拜占庭風格的石拱，附近牆上有紀念他的石牌。" },
+        { "title": "他到最後都不改口", "text": "傳說臨終前朋友勸他承認說謊，他回答：「我連看到的一半都還沒說完呢。」" }
+      ],
+      "tip": "這裡很小也很好走過頭，跟著地圖從里阿爾托橋過去只要幾分鐘。"
+    }
+  ],
+  "dishes": [
+    {
+      "name": "威尼斯一口小點", "localName": "Cicchetti",
+      "text": "站著吃的下酒小點，一個大約幾歐元。必點奶油鱈魚抹醬，綿密得像慕斯；還有加了洋蔥、葡萄乾的醋漬沙丁魚，以前是水手為了保存魚想出來的。",
+      "shops": [
+        { "name": "Cantina Do Mori", "address": "Calle dei Do Mori 429，里阿爾托市場旁", "mapQuery": "Cantina Do Mori, San Polo, Venezia", "note": "據說 1462 年就開業的老酒館，天花板掛滿銅壺。店很小，18 人請分批。" },
+        { "name": "All'Arco", "address": "里阿爾托市場旁", "mapQuery": "All'Arco, San Polo, Venezia", "note": "小點現做、配料新鮮，但通常下午就打烊，適合中午去。" }
+      ]
+    },
+    {
+      "name": "嘉年華甜甜圈", "localName": "Frittelle",
+      "text": "只有嘉年華前後才吃得到的炸麵糰，有葡萄乾原味，也有包卡士達的。錯過要再等一年。",
+      "shops": [
+        { "name": "Pasticceria Tonolo", "address": "Calle San Pantalon", "mapQuery": "Pasticceria Tonolo, Venezia", "note": "當地人排隊的老甜點店，離學院橋走路約 10 分鐘。" }
+      ]
+    },
+    {
+      "name": "聖馬可廣場老咖啡館", "localName": "Caffè storici",
+      "text": "一杯咖啡不便宜，買的是坐在三百年歷史裡的時間。",
+      "shops": [
+        { "name": "Caffè Florian 花神咖啡館", "address": "聖馬可廣場南側", "mapQuery": "Caffè Florian, Piazza San Marco, Venezia", "note": "1720 年開業，義大利持續營業最久的咖啡館。招牌是濃到像布丁的熱巧克力。" },
+        { "name": "Gran Caffè Quadri", "address": "聖馬可廣場北側", "mapQuery": "Gran Caffè Quadri, Venezia", "note": "1775 年創立，古典裝潢加上現代設計，也有人叫它「油畫咖啡館」。" },
+        { "name": "Caffè Lavena", "address": "聖馬可廣場北側", "mapQuery": "Caffè Lavena, Venezia", "note": "1750 年創立，作曲家華格納當年常來找靈感。" }
+      ]
+    },
+    {
+      "name": "布拉諾島海味", "localName": "Risotto di gò e fritto misto",
+      "text": "島上的招牌是用潟湖小魚熬湯做的燉飯，看起來樸素，喝得到整片海。趕時間就買紙筒裝的炸海鮮，邊走邊吃。",
+      "shops": [
+        { "name": "Trattoria al Gatto Nero", "address": "Via Giudecca 88, Burano", "mapQuery": "Trattoria al Gatto Nero, Burano", "note": "島上最有名的燉飯餐廳，需要提早訂位，週一通常公休，請先確認。" },
+        { "name": "AI BANKY", "address": "Burano", "mapQuery": "Ai Banky Cicchetteria Burano", "note": "外帶炸海鮮，適合大家分著吃。" }
+      ]
+    },
+    {
+      "name": "布拉諾奶油餅乾", "localName": "Bussolà",
+      "text": "蛋黃和奶油做的黃色餅乾，圓圈的叫 Bussolà，S 形的叫 Esse。以前漁夫的太太烤給先生出海吃，放很久也不會壞，很適合當伴手禮。",
+      "shops": [
+        { "name": "島上烘焙店", "address": "Via Baldassarre Galuppi, Burano", "mapQuery": "bussolà pasticceria, Via Baldassarre Galuppi, Burano", "note": "主街上好幾家都有賣，聞到奶油香就對了。" }
+      ]
+    }
+  ]
+}

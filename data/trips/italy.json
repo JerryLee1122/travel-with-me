@@ -1,0 +1,50 @@
+{
+  "id": "italy",
+  "name": "義大利",
+  "cover": "rialto",
+  "days": [
+    {
+      "date": "day-1", "label": "第 1 天", "title": "維羅納",
+      "places": ["castel-san-pietro", "ponte-pietra", "erbe", "signori", "giulietta", "mazzini", "arena", "castelvecchio"],
+      "extra": []
+    },
+    {
+      "date": "day-2", "label": "第 2 天", "title": "多洛米蒂與波扎諾",
+      "places": ["seceda", "ortisei", "alpe-di-siusi", "ranui", "otzi", "waltherpark", "walther", "bolzano-duomo"],
+      "extra": ["resciesa"]
+    },
+    {
+      "date": "day-3", "label": "第 3 天", "title": "威尼斯彩色島",
+      "note": "嘉年華期間人潮很多，搭水上巴士請多留時間。",
+      "places": ["santa-lucia", "burano"],
+      "extra": ["murano"]
+    },
+    {
+      "date": "day-4", "label": "第 4 天", "title": "威尼斯本島",
+      "note": "遇到嘉年華時，聖馬可廣場會很擠，也最容易拍到華麗面具。",
+      "places": ["sospiri", "ducale", "campanile-marco", "piazza-marco", "basilica-marco", "salute", "acqua-alta", "rialto", "san-giorgio", "zattere", "ponte-accademia"],
+      "extra": ["strada-nova", "rialto-market", "milion"]
+    },
+    {
+      "date": "day-5", "label": "第 5 天", "title": "佛羅倫斯",
+      "places": ["accademia", "mercato", "medici", "repubblica", "santa-trinita", "ponte-vecchio", "smn", "ferragamo", "porcellino"],
+      "extra": ["leonardo-interactive"]
+    },
+    {
+      "date": "day-6", "label": "第 6 天", "title": "比薩與佛羅倫斯",
+      "places": ["pisa-tower", "pisa-duomo", "pisa-battistero", "santa-croce", "uffizi", "signoria", "ponte-grazie"],
+      "extra": ["palazzo-vecchio", "museo-galileo", "bargello"]
+    },
+    {
+      "date": "day-7", "label": "第 7 天", "title": "佛羅倫斯",
+      "places": ["san-miniato", "piazzale", "duomo-firenze", "giotto-tower", "battistero", "casa-dante"],
+      "extra": []
+    },
+    {
+      "date": "day-8", "label": "第 8 天", "title": "米蘭",
+      "note": "遇到嘉年華時，大教堂廣場可能有活動。",
+      "places": ["last-supper", "piazza-duomo", "duomo-milano", "galleria", "rinascente"],
+      "extra": ["leonardo-museum"]
+    }
+  ]
+}

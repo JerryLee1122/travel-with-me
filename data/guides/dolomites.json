@@ -1,0 +1,157 @@
+{
+  "id": "dolomites",
+  "checked": "2026-12-23",
+  "name": "多洛米蒂與波扎諾",
+  "places": [
+    {
+      "id": "seceda", "name": "刀鋒山", "localName": "Seceda",
+      "lat": 46.60056, "lng": 11.72704, "radius": 700, "mapQuery": "Seceda, Ortisei",
+      "image": "images/dolomites/seceda.jpg",
+      "headline": "這排刀子，以前是熱帶海底的珊瑚礁",
+      "why": ["眼前像被刀削過的山脊，兩億多年前是溫暖海洋裡的珊瑚礁。後來非洲板塊撞上歐洲，把整片海底抬到了兩千多公尺高。", "一側是平緩的雪坡，另一側突然變成懸崖，好像有人把地球折了一角。這也是多洛米蒂被列為世界自然遺產的原因之一。"],
+      "highlights": [
+        { "title": "山的名字就叫「針」", "photo": "Odle Geisler group Seceda", "text": "後面的奧德爾群山（Odle），在當地的拉丁語裡是「針」的意思。數數看你能看到幾根。" },
+        { "title": "轉過身，還有一座巨石堡", "image": "images/dolomites/spot-sassolungo.jpg", "text": "從纜車站往另一個方向看，那座獨立的巨大岩山是薩索隆戈（Sassolungo），高 3,181 公尺。" },
+        { "title": "山會變成粉紅色", "photo": "Enrosadira Dolomites", "text": "日出日落時，淺色岩石會染成粉紅和橘紅，當地人叫 Enrosadira。傳說是矮人國王的玫瑰園被施了魔法，只在天亮和天黑之間現身。" }
+      ],
+      "info": [
+        { "label": "冬季營運", "text": "2026/12/4–2027/4/4，山頂段約 8:30–16:15" },
+        { "label": "票價", "text": "Ortisei 來回，成人 74 歐元。請先到官網確認是否要預約時段" }
+      ],
+      "links": [{ "label": "纜車官網", "url": "https://www.seceda.it/en/winter" }],
+      "tip": "出站後到觀景點要走 10–15 分鐘上坡。海拔約 2,450 公尺，長輩走慢一點，戴好墨鏡和手套。"
+    },
+    {
+      "id": "ortisei", "name": "奧爾蒂塞伊小鎮", "localName": "Ortisei / St. Ulrich / Urtijëi",
+      "lat": 46.5745, "lng": 11.6722, "radius": 450, "mapQuery": "Piazza Sant'Antonio, Ortisei",
+      "image": "images/dolomites/ortisei.jpg",
+      "headline": "一個小鎮，三個名字",
+      "why": ["路牌上寫著三個名字不是印錯。這裡的人說義大利語、德語，還有一種從古羅馬時代留下來的山區語言「拉丁語」（Ladin）。", "以前冬天大雪封山，沒辦法種田，村民就在家裡刻木頭。刻著刻著，這裡成了世界知名的木雕之鄉，許多教堂的聖像都出自這座山谷。"],
+      "highlights": [
+        { "title": "逛木雕店", "photo": "Ortisei wood carving shop", "text": "從聖安東尼奧廣場沿著雷齊亞大街走，櫥窗裡有聖像、動物，也有現代雕塑。問問店家哪些是手工刻的。" },
+        { "title": "彩色房屋和山牆壁畫", "text": "這裡看起來比較像奧地利，因為南蒂羅爾直到第一次世界大戰後才成為義大利的領土。" }
+      ],
+      "tip": "想買小木雕當紀念品，挑有當地手工認證標章的。"
+    },
+    {
+      "id": "alpe-di-siusi", "name": "休斯高原", "localName": "Alpe di Siusi / Seiser Alm",
+      "lat": 46.5585, "lng": 11.6575, "radius": 1500, "mapQuery": "Mont Sëuc, Alpe di Siusi",
+      "image": "images/dolomites/alpe-di-siusi.jpg",
+      "headline": "歐洲最大的高山草原，傳說有女巫出沒",
+      "why": ["它的面積約 56 平方公里，是歐洲最大的高山草原。夏天滿地野花，2 月則是一整片柔軟的雪原。", "遠處平頂的施勒恩峰（Sciliar），傳說是女巫開派對的地方。山區天氣說變就變，以前的人就怪到女巫頭上。"],
+      "highlights": [
+        { "title": "巨人埋在這裡", "photo": "Cinque Dita Fünffingerspitze Sassolungo", "text": "傳說愛偷東西的巨人被處罰埋進土裡，只剩一隻手露在外面，就是薩索隆戈旁邊的「五指峰」。" },
+        { "title": "三種長相的山", "photo": "Alpe di Siusi Sassolungo Sassopiatto Sciliar", "text": "尖尖的是薩索隆戈，斜斜一大片的是薩索皮亞托，平頂像城堡的是施勒恩峰。看過一次就不會認錯。" },
+        { "title": "不用走太遠", "text": "一出纜車站就看得到薩索隆戈。往右上方走一小段，就有開闊的平台可以拍照。" }
+      ],
+      "tip": "帶長輩或小孩的話，這裡比刀鋒山平緩，走起來輕鬆很多。"
+    },
+    {
+      "id": "ranui", "name": "聖約翰教堂", "localName": "St. Johann in Ranui",
+      "lat": 46.63503, "lng": 11.72428, "radius": 350, "mapQuery": "St. Johann in Ranui, Val di Funes",
+      "image": "images/dolomites/ranui.jpg",
+      "headline": "草原上那座孤零零的小教堂",
+      "why": ["富內斯山谷裡，一座洋蔥頂小教堂獨自站在草地上，背後是整排像牙齒的奧德爾群山。它小到一次坐不了幾個人，卻是整個多洛米蒂最常被拍的教堂。", "這是 1744 年一個家族為自己農莊蓋的私人教堂，獻給聖約翰·內波穆克。他是保護人們不被洪水侵襲的聖人，所以教堂才會蓋在溪谷邊。"],
+      "highlights": [
+        { "title": "你早上在山的另一面", "text": "背後這排尖峰和早上在刀鋒山看到的是同一座山群，現在看的是它的北面。" },
+        { "title": "14:00–15:00 光線最好", "text": "冬天太陽很早就落到山後，過了 15:30 山谷會很快變暗變冷，請盡量早點到。" }
+      ],
+      "info": [
+        { "label": "門票", "text": "走進草地約 4–5 歐元，教堂內部通常不開放；在路邊的觀景點拍照免費" }
+      ],
+      "tip": "站在路邊的觀景點，教堂和山剛好疊在一起，不用走進去也很好拍。"
+    },
+    {
+      "id": "resciesa", "name": "雷斯切薩高原", "localName": "Resciesa / Raschötz",
+      "lat": 46.59791, "lng": 11.67938, "radius": 900, "mapQuery": "Resciesa funicular, Ortisei",
+      "image": "images/dolomites/resciesa.jpg",
+      "headline": "坐地軌纜車，去看安靜版的多洛米蒂",
+      "why": ["從奧爾蒂塞伊搭地軌纜車穿過森林，就到海拔約 2,100 公尺的高原。這裡遊客比刀鋒山少很多，風景卻一次全包。", "奧德爾群山、薩索隆戈、休斯高原和施勒恩峰都看得到，天氣好的時候，還能看到多洛米蒂最高峰、有「皇后」之稱的馬爾莫拉達山。"],
+      "highlights": [
+        { "title": "選最下面的車廂", "text": "上山時坐在最靠下方的車廂往後看，小鎮會越變越小，薩索隆戈則越升越高。" },
+        { "title": "不想走路也可以", "text": "車站旁的山屋就能看到薩索隆戈，喝杯熱巧克力再下山，也很滿足。" }
+      ],
+      "info": [{ "label": "冬季營運", "text": "2026/12/19–2027/3/31，9:00–16:00" }],
+      "tip": "刀鋒山如果起霧或人太多，可以改來這裡。"
+    },
+    {
+      "id": "otzi", "name": "南蒂羅爾考古學博物館", "localName": "Museo Archeologico dell'Alto Adige",
+      "lat": 46.49987, "lng": 11.34953, "radius": 60, "mapQuery": "South Tyrol Museum of Archaeology, Bolzano",
+      "image": "images/dolomites/otzi.jpg",
+      "headline": "一樁 5,300 年前的懸案，死者就在裡面",
+      "why": ["1991 年，一對德國夫妻在冰川上健行，看到冰裡露出一具遺體，以為是遇難的登山客。結果他比金字塔還老，大約死於 5,300 年前。", "他被取名為「奧茲」，皮膚、衣服、工具，連胃裡的最後一餐都留了下來。科學家像辦案一樣查了三十多年，最後發現他是被人從背後射殺的。"],
+      "highlights": [
+        { "title": "透過小窗見他本人", "text": "奧茲躺在零下 6 度的冷藏室裡，要從一扇小窗往內看。請大家分批、安靜地看，他畢竟是一位真實的古人。" },
+        { "title": "兇手的箭還在肩膀裡", "photo": "Ötzi arrowhead X-ray", "text": "2001 年照 X 光時，才發現他左肩裡有一個石箭頭。箭切斷了血管，他很可能很快就失血過多而死。" },
+        { "title": "61 個刺青", "photo": "Ötzi tattoos", "text": "他身上有 61 處線條刺青，多半在關節和背部。有人猜測那不是裝飾，而是古代治療痠痛的方法。" },
+        { "title": "一把貴得離譜的斧頭", "photo": "Ötzi copper axe", "text": "那個年代銅很珍貴，他卻有一把完整的銅斧，銅還是從遙遠的托斯卡尼來的。兇手沒把斧頭拿走，所以應該不是搶劫。" }
+      ],
+      "info": [
+        { "label": "開放時間", "text": "週二至週日 10:00–18:00，最後入場 17:30，週一休館" },
+        { "label": "票價", "text": "全票 13 歐元，優待票 10 歐元。門票只在現場賣，但可以先上網預約時段，少排一點隊" }
+      ],
+      "links": [{ "label": "官網", "url": "https://www.iceman.it/en/" }],
+      "tip": "有電梯可以到各樓層。先看他的衣服和工具，再去看本人，最後看真人復原模型，故事會最完整。"
+    },
+    {
+      "id": "waltherpark", "name": "WaltherPark 與中央市場", "localName": "WaltherPark / Il Mercato Centrale",
+      "lat": 46.4975, "lng": 11.3563, "radius": 90, "mapQuery": "WaltherPark, Bolzano",
+      "headline": "波扎諾最新的客廳，晚餐和採買一次解決",
+      "why": ["這座 2025 年 10 月才開幕的複合商場，把購物中心、美食廣場和超市放在同一棟。開幕第一天就湧進六萬多人，是波扎諾人口的一半以上。", "二樓的 Il Mercato Centrale 和佛羅倫斯中央市場是同一個品牌，各攤由不同的職人掌廚，一家人可以各吃各的。"],
+      "highlights": [
+        { "title": "人多最適合的晚餐", "text": "不用大家決定同一家餐廳。先佔好座位，再分頭去買，三代同堂都能找到想吃的。" },
+        { "title": "順便買隔天的午餐", "text": "地下層的 Esselunga 超市可以買麵包、火腿、水果和水，隔天帶上車很方便。" }
+      ],
+      "info": [
+        { "label": "中央市場", "text": "週日至週四約到 22:00" },
+        { "label": "Esselunga 超市", "text": "週日 8:30–20:00，建議先採買再吃飯" }
+      ],
+      "tip": "記得帶購物袋。"
+    },
+    {
+      "id": "walther", "name": "華瑟廣場", "localName": "Piazza Walther / Waltherplatz",
+      "lat": 46.49841, "lng": 11.35464, "radius": 55, "mapQuery": "Piazza Walther, Bolzano",
+      "image": "images/dolomites/walther.jpg",
+      "headline": "一位詩人被趕走，46 年後才回到廣場",
+      "why": ["廣場中央的白色雕像，是中世紀的德語情歌詩人瓦爾特·馮·德·福格爾魏德，大概就是八百年前的創作歌手。", "墨索里尼時代想把這裡變得更「義大利」，嫌他是德語詩人，1935 年把雕像搬到別的公園。一直到 1981 年，他才重新站回廣場中央。"],
+      "highlights": [
+        { "title": "聽聽旁邊的人說什麼話", "text": "這裡的居民會說義大利語和德語，街名都有兩種。坐著聽五分鐘，你會不確定自己到底在哪一國。" }
+      ],
+      "tip": "晚餐後走回飯店會經過這裡，夜裡打燈的大教堂很漂亮。"
+    },
+    {
+      "id": "bolzano-duomo", "name": "波扎諾主教座堂", "localName": "Duomo di Bolzano",
+      "lat": 46.49754, "lng": 11.35394, "radius": 45, "mapQuery": "Duomo di Bolzano",
+      "image": "images/dolomites/bolzano-duomo.jpg",
+      "headline": "屋頂像織了一件花毛衣的教堂",
+      "why": ["第一眼一定會被屋頂吸引。綠、黃、白、黑的琉璃瓦拼成菱形圖案，這種屋頂在阿爾卑斯山北邊比較常見，維也納大教堂也有。", "旁邊高 65 公尺的尖塔像蕾絲一樣鏤空。第二次世界大戰時教堂被炸得很嚴重，現在看到的是戰後修復的樣子。"],
+      "highlights": [
+        { "title": "找到葡萄藤小門", "photo": "Leitacher Törl Bozner Dom", "text": "北側有一扇「葡萄酒門」，刻著葡萄藤和採收的農人。據說教堂曾有在門口賣酒的特權，賺來的錢就用來蓋教堂。" }
+      ],
+      "tip": "從華瑟廣場的角度，可以同時拍到彩色屋頂和尖塔。"
+    }
+  ],
+  "dishes": [
+    {
+      "name": "麵包丸子", "localName": "Canederli / Knödel",
+      "text": "把隔夜麵包加上煙燻火腿、起司揉成大丸子，放進熱湯或淋上奶油。以前是窮人不浪費食物的辦法，現在是雪地裡最療癒的一道菜。",
+      "shops": [
+        { "name": "Il Mercato Centrale Bolzano", "address": "WaltherPark 2 樓", "mapQuery": "Il Mercato Centrale Bolzano, WaltherPark", "note": "攤位多，適合大家庭各點各的。" }
+      ]
+    },
+    {
+      "name": "煙燻火腿 Speck", "localName": "Speck Alto Adige",
+      "text": "南蒂羅爾的招牌火腿，先輕輕煙燻，再用山裡的冷空氣風乾好幾個月。比帕瑪火腿更香、更有嚼勁。",
+      "shops": [
+        { "name": "Esselunga 超市", "address": "WaltherPark 地下層", "mapQuery": "Esselunga WaltherPark, Bolzano", "note": "買真空包裝的切片配麵包，就是隔天的午餐。肉製品不能帶回台灣，請在當地吃完。" }
+      ]
+    },
+    {
+      "name": "蘋果捲", "localName": "Apfelstrudel",
+      "text": "這一帶是義大利最大的蘋果產區。薄薄的餅皮包著蘋果、葡萄乾和肉桂，熱熱地配香草醬最好吃。",
+      "shops": [
+        { "name": "奧爾蒂塞伊咖啡館", "address": "Strada Rezia 一帶", "mapQuery": "Apfelstrudel cafe, Strada Rezia, Ortisei", "note": "下山後來一份，順便暖暖手。" }
+      ]
+    }
+  ]
+}

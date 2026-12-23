@@ -1,0 +1,36 @@
+{
+"works": [
+  {
+    "id": "judgment", "title": "最後的審判", "artist": "瓦薩里與祖卡里", "year": "1572–1579 年", "room": "圓頂內側",
+    "image": "images/florence/last-judgment.jpg", "width": 1920, "height": 1272,
+    "hook": "三千六百平方公尺的天花板，大師畫到一半過世了",
+    "story": [
+      "瓦薩里爬上將近一百公尺高的圓頂開始畫，兩年後過世。接手的祖卡里個性很衝，不喜歡瓦薩里的畫法，下面幾圈就照自己的方式畫。",
+      "所以這幅畫像接力賽，由上往下看，越靠近下面越誇張。最底下的地獄裡，有怪獸、火焰和正在被處罰的壞人。"
+    ],
+    "why": "它是世界上最大的宗教壁畫之一。當年有人批評它毀了布魯內萊斯基純淨的圓頂，還有人想用白漆蓋掉，幸好沒有真的動手。",
+    "details": [
+      { "id": "christ", "title": "金光中央的審判者", "image": "images/florence/duomo-firenze-judgment-christ.jpg", "x": 51, "y": 40, "text": "耶穌坐在金光裡，天使拿著十字架站在旁邊。從地面看他小小的，其實每個人物都有好幾公尺高。" },
+      { "id": "time", "title": "骷髏在準備收工", "image": "images/florence/duomo-firenze-judgment-time.jpg", "x": 64, "y": 81, "text": "看下方那具白色骷髏，代表死亡；左邊的老人代表時間。世界末日到了，連時間和死亡都要下班了。" }
+    ],
+    "ask": "站到圓頂正下方抬頭看，最中間透光的小洞叫燈亭。你覺得從地面到那裡，等於幾層樓？（大約 30 層。）",
+    "source": "https://duomo.firenze.it/en/home"
+  },
+  {
+    "id": "dante", "title": "但丁與《神曲》", "artist": "米凱利諾", "year": "1465 年", "room": "左側牆面",
+    "image": "images/florence/dante-fresco.jpg", "width": 1920, "height": 1546,
+    "hook": "一張圖看懂地獄、煉獄和天堂",
+    "story": [
+      "這是但丁 200 歲冥誕時畫的。他站在佛羅倫斯城牆外，手裡拿著《神曲》，卻進不了城，因為他到死都是被放逐的人。",
+      "他伸手指向左邊的地獄，罪人正排隊往下走；背後是像蛋糕一樣一層層的煉獄山；頭頂的藍色圓弧就是天堂。"
+    ],
+    "why": "畫家把一整本難讀的長詩，畫成一張海報。右邊的大教堂圓頂在但丁活著的時候根本還沒蓋，等於讓他看見了家鄉的未來。",
+    "details": [
+      { "id": "hell", "title": "排隊下地獄", "image": "images/florence/duomo-firenze-dante-hell.jpg", "x": 12, "y": 68, "text": "一群沒穿衣服的人跟著旗子往下走，旁邊有綠色和藍色的魔鬼趕路。領頭的旗子一直跑，他們就得一直追，這是給一輩子不肯選邊站的人的處罰。" },
+      { "id": "mountain", "title": "像生日蛋糕的煉獄", "image": "images/florence/duomo-firenze-dante-mountain.jpg", "x": 40, "y": 32, "text": "一共有七層，代表七宗罪，要一層層爬上去把錯改掉。山頂有一小片花園，站著亞當和夏娃，那裡就是天堂的入口。" }
+    ],
+    "ask": "找找看天空中的日、月和星星。畫裡一共有幾顆？",
+    "source": "https://duomo.firenze.it/en/home"
+  }
+]
+}

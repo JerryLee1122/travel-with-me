@@ -1,0 +1,350 @@
+{
+  "id": "florence",
+  "checked": "2026-12-23",
+  "name": "佛羅倫斯",
+  "places": [
+    {
+      "id": "accademia", "name": "學院美術館", "localName": "Galleria dell'Accademia",
+      "lat": 43.7769, "lng": 11.2589, "radius": 60, "mapQuery": "Galleria dell'Accademia, Firenze",
+      "image": "images/florence/accademia.jpg",
+      "headline": "所有人都為了同一個男人而來",
+      "why": ["這座美術館有很多收藏，但老實說，大家都是來看《大衛像》的。他原本站在領主廣場上吹風淋雨，1873 年才搬進這裡，還專門為他蓋了一座有天窗的圓頂大廳。", "最聰明的安排，是走向大衛的那條長廊。兩旁站著米開朗基羅沒刻完的「囚奴」，你會先看到人被困在石頭裡，再看到完全自由的大衛。"],
+      "tip": "動線：巨像廳 → 囚奴長廊 → 大衛像 → 樂器博物館。樂器區有史特拉底瓦里的琴，也有鋼琴發明人製作的早期鋼琴，可以讓怕無聊的小朋友換個口味。",
+      "info": [
+        { "label": "開放時間", "text": "週二至週日 8:15–18:50，週一休館" },
+        { "label": "入場", "text": "請提早 15 分鐘到預約通道。未滿 18 歲免費，但仍要有預約券和護照" }
+      ],
+      "links": [{ "label": "官網", "url": "https://www.galleriaaccademiafirenze.it/en/" }]
+    },
+    {
+      "id": "mercato", "name": "佛羅倫斯中央市場", "localName": "Mercato Centrale",
+      "lat": 43.77667, "lng": 11.25333, "radius": 65, "mapQuery": "Mercato Centrale, Firenze",
+      "image": "images/florence/mercato.jpg",
+      "headline": "一樓買菜，二樓吃飯，一百五十年的大食堂",
+      "why": ["這座鐵和玻璃蓋的市場在 1874 年開幕，設計師門戈尼就是設計米蘭「艾曼紐二世拱廊」的人。到了米蘭，你會發現兩棟建築的骨架很像。", "一樓是傳統市場，賣肉、起司、松露和乾貨；二樓是現代美食廣場，想吃什麼都有。"],
+      "highlights": [
+        { "title": "Nerbone 牛肚包", "image": "images/florence/spot-lampredotto.jpg", "text": "一樓的老攤位，1872 年就開始賣了，比市場本身還老。點 Lampredotto，麵包要請他沾一下湯汁。" },
+        { "title": "佛羅倫斯夾餅怎麼點", "text": "想切半分著吃，可以說「Tagliata a metà, per favore」，念起來像「塔利亞塔 阿 美塔，佩爾 法沃雷」。" }
+      ],
+      "info": [{ "label": "提醒", "text": "一樓攤位大多下午 2 點左右就收攤，想吃 Nerbone 要先去一樓。二樓開到晚上，不用急" }],
+      "tip": "二樓有廁所，去麥第奇小聖堂之前先上。"
+    },
+    {
+      "id": "medici", "name": "麥第奇小聖堂", "localName": "Cappelle Medicee",
+      "lat": 43.7751, "lng": 11.2534, "radius": 50, "mapQuery": "Cappelle Medicee, Firenze",
+      "image": "images/florence/medici.jpg",
+      "headline": "有錢到連墳墓都用寶石拼",
+      "why": ["麥第奇家族靠銀行起家，統治佛羅倫斯三百年，出過教宗和法國王后，也贊助了半部文藝復興。這裡是他們的家族墓園。", "同一棟建築裡有兩種炫富方式：一間用滿牆的彩色寶石，一間請米開朗基羅親手設計。"],
+      "highlights": [
+        { "title": "米開朗基羅的藏身處", "photo": "Michelangelo secret room Medici Chapels drawings", "text": "1530 年麥第奇家族奪回政權，米開朗基羅因為幫過反對派，躲起來兩個月。1975 年，有人在新聖器室底下發現一間小密室，牆上滿是炭筆畫，很多人相信就是他躲藏時畫的。" }
+      ],
+      "info": [
+        { "label": "開放時間", "text": "週二至週日 8:15–18:50，最後入場約 18:10，週一休館" },
+        { "label": "設備", "text": "有電梯，廁所在地下一層的出口旁" }
+      ],
+      "links": [{ "label": "官網", "url": "https://bargellomusei.it/en/museum/cappelle-medicee/" }],
+      "tip": "先看金碧輝煌的君主禮拜堂，再進安靜的新聖器室，反差最強。"
+    },
+    {
+      "id": "repubblica", "name": "共和廣場", "localName": "Piazza della Repubblica",
+      "lat": 43.77139, "lng": 11.25389, "radius": 55, "mapQuery": "Piazza della Repubblica, Firenze",
+      "image": "images/florence/repubblica.jpg",
+      "headline": "為了變漂亮，拆掉了一千年的老街",
+      "why": ["兩千年前，這裡是羅馬人的市中心廣場，後來成為擁擠的老市場和猶太區。19 世紀佛羅倫斯短暫當過義大利首都，政府就把老房子拆光，蓋成像巴黎一樣的大廣場。", "大拱門上刻著一句得意的話，大意是「從百年的髒亂中，重獲新生」。不過很多佛羅倫斯人至今仍覺得可惜。"],
+      "highlights": [
+        { "title": "旋轉木馬", "image": "images/florence/spot-carousel.jpg", "text": "廣場上有一座復古旋轉木馬，讓小朋友休息一下，大人剛好喝咖啡。" },
+        { "title": "文人的老咖啡館", "photo": "Caffè Gilli Firenze interior", "text": "廣場邊的 Gilli 從 1733 年開到現在，隔壁的 Paszkowski 以前是作家和藝術家聚會的地方。" }
+      ],
+      "tip": "站著在吧台喝咖啡，比坐下來便宜很多，當地人都這樣。"
+    },
+    {
+      "id": "santa-trinita", "name": "聖三一橋", "localName": "Ponte Santa Trinita",
+      "lat": 43.76903, "lng": 11.25032, "radius": 60, "mapQuery": "Ponte Santa Trinita, Firenze",
+      "image": "images/florence/santa-trinita.jpg",
+      "headline": "看老橋最好的地方，是站在另一座橋上",
+      "why": ["站在老橋上，是看不到老橋的。往西走到聖三一橋，老橋的正面和倒影就會完整出現在眼前。", "這座橋本身也很美，扁扁的弧線像是用手畫出來的。1944 年它被德軍炸毀，市民從河裡撈回石塊，照原樣重建。"],
+      "highlights": [
+        { "title": "失蹤了 17 年的頭", "image": "images/florence/spot-primavera.jpg", "text": "橋頭有四季女神雕像。重建後，「春天」的頭一直找不到，還有人懸賞。直到 1961 年，才在河床裡被挖出來裝回去。" }
+      ],
+      "tip": "日落前 20 分鐘到橋中央，面向東邊的老橋拍。"
+    },
+    {
+      "id": "ponte-vecchio", "name": "老橋", "localName": "Ponte Vecchio",
+      "lat": 43.76799, "lng": 11.25316, "radius": 60, "mapQuery": "Ponte Vecchio, Firenze",
+      "image": "images/florence/ponte-vecchio.jpg",
+      "headline": "以前賣豬肉，現在賣黃金",
+      "why": ["這座橋 1345 年就在了。最早橋上都是肉販，內臟和血水直接往河裡丟，臭得不得了。", "後來大公要從橋上的祕密走廊去上班，受不了這個味道，就在 1593 年把肉販趕走，只准金匠進駐。直到今天，橋上還是整排珠寶店。"],
+      "highlights": [
+        { "title": "橋上面還有一條路", "image": "images/florence/spot-vasari.jpg", "text": "抬頭看店鋪上方那排小方窗，就是瓦薩里走廊。麥第奇家族從辦公室走回家，不用跟市民擠，也不怕被刺殺。" },
+        { "title": "二戰唯一留下的橋", "text": "1944 年德軍炸掉了佛羅倫斯所有的橋，只有老橋留下來，不過兩端的房子還是被炸成瓦礫，用來擋住盟軍。" }
+      ],
+      "tip": "橋上人多，想拍橋的全貌，請到聖三一橋或恩寵橋。"
+    },
+    {
+      "id": "smn", "name": "聖塔瑪莉亞修道院香水", "localName": "Officina Profumo-Farmaceutica di Santa Maria Novella",
+      "lat": 43.77434, "lng": 11.24788, "radius": 45, "mapQuery": "Officina Profumo-Farmaceutica di Santa Maria Novella, Via della Scala 16, Firenze",
+      "headline": "修士種草藥，結果變成了香水王國",
+      "why": ["它的歷史可以追溯到 1221 年，道明會修士在修道院裡種草藥、做藥膏。瘟疫流行時，他們還用玫瑰水來消毒。", "1533 年，麥第奇家的凱薩琳要嫁到法國當王妃，修士替她調了一款香水，叫做「王后之水」，後來也讓法國人迷上香水。"],
+      "highlights": [
+        { "title": "Via della Scala 本店像博物館", "photo": "Officina Profumo Farmaceutica Santa Maria Novella Via della Scala", "text": "本店有壁畫天花板和老藥櫃，不買東西也值得進去看看。Via Roma 分店比較順路，適合直接購物。" }
+      ],
+      "tip": "想送禮又怕香水不合適，香皂和香氛蠟片比較安全。同一家店單筆滿 70.01 歐元可以退稅，記得帶護照。"
+    },
+    {
+      "id": "ferragamo", "name": "費拉格慕博物館", "localName": "Museo Salvatore Ferragamo",
+      "lat": 43.76959, "lng": 11.25099, "radius": 35, "mapQuery": "Museo Salvatore Ferragamo, Firenze",
+      "image": "images/florence/ferragamo.jpg",
+      "headline": "好萊塢明星的鞋，都在這座中世紀城堡裡",
+      "why": ["費拉格慕出生在貧窮的農家，9 歲就替妹妹做了第一雙鞋。他後來到了好萊塢，替瑪麗蓮·夢露、奧黛麗·赫本等明星做鞋。", "二次大戰時缺少鋼材，做不了高跟鞋的支撐，他就用軟木塞疊成鞋底，結果發明了楔型鞋。"],
+      "highlights": [
+        { "title": "明星的腳模", "photo": "Ferragamo museum shoe lasts celebrities", "text": "他替每位客人做專屬的木頭腳模，上面還寫著名字，展出內容會輪換，看看能不能找到你認識的明星。" }
+      ],
+      "info": [{ "label": "提醒", "text": "19:00 閉館，請先確認當天是否開放" }],
+      "tip": "就算不進館，外面這棟像城堡的 13 世紀宮殿也很值得抬頭看。"
+    },
+    {
+      "id": "porcellino", "name": "野豬噴泉", "localName": "Fontana del Porcellino",
+      "lat": 43.76987, "lng": 11.25422, "radius": 30, "mapQuery": "Fontana del Porcellino, Firenze",
+      "image": "images/florence/porcellino.jpg",
+      "headline": "鼻子被摸到發亮的許願豬",
+      "why": ["牠的名字是「小豬」，其實是一頭大野豬。17 世紀的雕刻家照著古代大理石像做成青銅，結果比原作還紅。", "安徒生來過佛羅倫斯，寫了一篇童話：窮孩子睡在銅豬背上，半夜銅豬活了過來，載著他逛遍全城。"],
+      "highlights": [
+        { "title": "許願的正確步驟", "image": "images/florence/spot-porcnose.jpg", "text": "把硬幣放進野豬嘴裡，讓它自己滑下去。如果掉進下方的水柵，願望就會實現；再摸摸鼻子，就會再回到佛羅倫斯。" },
+        { "title": "硬幣要掉進這裡", "image": "images/florence/spot-porcbase.jpg", "text": "這就是下方的水柵。硬幣從豬嘴滑下來，穿過縫隙才算成功。" },
+        { "title": "低頭看底座", "photo": "Porcellino Firenze base frog crab snake", "text": "豬腳旁邊藏著青蛙、螃蟹、蛇和蝸牛，讓小朋友找找看有幾種動物。" }
+      ],
+      "tip": "廣場上的是複製品，真品收藏在巴爾迪尼博物館。硬幣最後會捐給慈善機構。"
+    },
+    {
+      "id": "leonardo-interactive", "name": "達文西互動博物館", "localName": "Leonardo Interactive Museum",
+      "lat": 43.77497, "lng": 11.25901, "radius": 30, "mapQuery": "Leonardo Interactive Museum, Via dei Servi 66, Firenze",
+      "headline": "這裡的展品，全部都可以摸",
+      "why": ["看了好幾天「請勿觸摸」，小朋友終於可以動手了。這裡把達文西筆記本裡的坦克、飛行器、起重機和橋，做成真的能操作的木頭機器。", "轉齒輪、拉滑輪，自己動手搭一座不用釘子的橋，會發現達文西五百年前就在想工程師的問題。"],
+      "highlights": [
+        { "title": "挑戰自撐橋", "photo": "Leonardo da Vinci self supporting bridge", "text": "幾根木棍互相卡住就能承重，不用繩子也不用釘子。全家一起試試看。" }
+      ],
+      "info": [{ "label": "開放時間", "text": "多數資料寫每天 9:30–19:30，請以官網為準" }],
+      "tip": "離學院美術館走路只要幾分鐘，適合當下雨天或小朋友累了的備案。"
+    },
+    {
+      "id": "santa-croce", "name": "聖十字聖殿", "localName": "Basilica di Santa Croce",
+      "lat": 43.76842, "lng": 11.26272, "radius": 75, "mapQuery": "Basilica di Santa Croce, Firenze",
+      "image": "images/florence/santa-croce.jpg",
+      "headline": "課本裡的人，都住在這裡",
+      "why": ["米開朗基羅、伽利略、馬基維利，還有作曲家羅西尼，全都葬在同一間教堂裡。義大利人把它當成國家的榮譽殿堂。", "1817 年，法國作家司湯達看完這裡，感動到心跳加速、差點昏倒。後來醫生就把「被藝術美到不舒服」叫做「司湯達症候群」，也有人叫「佛羅倫斯症候群」。"],
+      "highlights": [
+        { "title": "帕齊禮拜堂", "image": "images/florence/pazzi.jpg", "text": "穿過迴廊就到了，由設計大教堂圓頂的布魯內萊斯基打造，只有灰色和白色，卻讓人馬上安靜下來。出錢的帕齊家族後來想刺殺麥第奇兄弟，計畫失敗，整個家族都垮了。" },
+        { "title": "找洪水的記號", "photo": "Firenze alluvione 1966 targa livello acqua", "text": "1966 年 11 月 4 日，阿諾河暴漲，教堂裡的水深達好幾公尺。教堂和附近街上，還留著標示當年水位的牌子。" }
+      ],
+      "info": [
+        { "label": "開放時間", "text": "平日約 9:30–17:30，最後入場約 17:00" },
+        { "label": "好消息", "text": "喬托壁畫所在的巴爾迪禮拜堂，修復四年後已在 2026 年 9 月重新開放" }
+      ],
+      "links": [{ "label": "官網", "url": "https://www.santacroceopera.it/" }],
+      "tip": "只有 30 分鐘的話，照這個順序：米開朗基羅之墓 → 但丁紀念碑 → 《聖母領報》石雕 → 喬托壁畫 → 對面牆邊的伽利略之墓。"
+    },
+    {
+      "id": "uffizi", "name": "烏菲茲美術館", "localName": "Galleria degli Uffizi",
+      "lat": 43.7678, "lng": 11.2553, "radius": 75, "mapQuery": "Galleria degli Uffizi, Firenze",
+      "image": "images/uffizi/venus.jpg", "coverPosition": "55% 20%",
+      "headline": "五百年前的辦公大樓，裝著半部文藝復興",
+      "why": ["「Uffizi」就是義大利文的「辦公室」。1560 年，統治佛羅倫斯的麥第奇家族請瓦薩里蓋了這棟行政大樓，後來卻把家族收藏一件件搬了進來。", "大家非來不可，是因為別的美術館有文藝復興的「代表作」，這裡則能讓你走一趟文藝復興的「現場」：波提且利、達文西、米開朗基羅都曾在這座城市工作，作品如今就掛在同一棟樓裡。"],
+      "highlights": [
+        { "title": "中庭拱廊的名人牆", "image": "images/florence/spot-dantemilan.jpg", "text": "館外拱廊的柱子之間站著托斯卡尼的名人雕像，可以找到但丁、達文西、米開朗基羅和伽利略。不用門票，最適合玩「猜猜我是誰」。" }
+      ],
+      "info": [
+        { "label": "開放時間", "text": "週二至週日 8:15–18:30，售票處 17:30 關閉" },
+        { "label": "休館", "text": "週一、1 月 1 日、12 月 25 日" },
+        { "label": "提醒", "text": "官網的達文西展廳在二樓，不是一樓。先看完二樓的波提且利、達文西和米開朗基羅，再下樓看提香和卡拉瓦喬，就不用走回頭路" },
+        { "label": "出發前確認", "text": "館內部分展廳整修中，作品也可能外借，請先看官網公告" }
+      ],
+      "links": [
+        { "label": "官網", "url": "https://www.uffizi.it/en/the-uffizi" },
+        { "label": "未展出作品公告", "url": "https://www.uffizi.it/en/notices/artworks-not-on-display" }
+      ],
+      "tip": "時間不多的話，照下面的順序看就好。先逛二樓，再下到一樓。"
+    },
+    {
+      "id": "signoria", "name": "領主廣場與傭兵涼廊", "localName": "Piazza della Signoria",
+      "lat": 43.76945, "lng": 11.25555, "radius": 55, "mapQuery": "Piazza della Signoria, Firenze",
+      "image": "images/florence/signoria.jpg",
+      "headline": "不用門票的雕像樂園，每一座都有心機",
+      "why": ["七百年來，佛羅倫斯的大事都在這裡發生：開會、慶祝、造反，也處決犯人。", "廣場上的雕像不只是裝飾，更像政治海報。大衛代表「小國也能打敗巨人」，拿著人頭的柏修斯則是麥第奇家族在提醒大家：別想造反。"],
+      "highlights": [
+        { "title": "大衛原本的位置", "photo": "David copy Palazzo Vecchio entrance", "text": "市政廳門口的大衛像是複製品，但位置是真的，原作在這裡站了 369 年。" },
+        { "title": "地上的圓形石牌", "image": "images/florence/spot-savonarola.jpg", "text": "噴泉前的地面有一塊圓牌，標示修士薩佛納羅拉在 1498 年被燒死的地方。他曾在同一座廣場燒掉大批藝術品和奢侈品，沒想到一年後輪到自己。" },
+        { "title": "牆角偷刻的人臉", "photo": "Importuno di Michelangelo Palazzo Vecchio", "text": "面向市政廳，在大門右邊靠近烏菲茲的牆角，找一個刻在石頭上的側臉。傳說是米開朗基羅背對著牆刻出來的。" }
+      ],
+      "tip": "廣場邊的 Rivoire 是喝熱巧克力的老店，坐下來就能看著整座廣場。"
+    },
+    {
+      "id": "palazzo-vecchio", "name": "舊宮", "localName": "Palazzo Vecchio",
+      "lat": 43.7694, "lng": 11.2563, "radius": 35, "mapQuery": "Palazzo Vecchio, Firenze",
+      "image": "images/florence/palazzo-vecchio.jpg",
+      "headline": "一面牆後面，可能藏著失蹤的達文西",
+      "why": ["這座像城堡的建築 1299 年動工，到今天還是佛羅倫斯的市政府，市長就在古蹟裡上班。", "最精彩的是二樓的五百人大廳。1504 年前後，達文西和米開朗基羅被找來畫同一個大廳的兩面牆。兩位死對頭正面對決，結果卻兩幅都沒完成。"],
+      "highlights": [
+        { "title": "Cerca trova：去找，就會找到", "image": "images/florence/spot-sala.jpg", "text": "瓦薩里後來重畫了整面牆，卻在一面綠色小旗上寫下「Cerca trova」。有人相信他捨不得毀掉達文西的《安吉里之戰》，把它藏在牆後。至今沒有證實。我們現在只能從別人的摹本，猜想它原本的樣子。" },
+        { "title": "看過《達文西密碼》系列嗎？", "image": "images/florence/spot-dantemask.jpg", "text": "丹·布朗的《地獄》就在這裡展開，線索正是 Cerca trova，還有館內收藏的但丁面具。" }
+      ],
+      "tip": "不買票也可以走進第一個中庭，看看滿滿裝飾的柱子。"
+    },
+    {
+      "id": "ponte-grazie", "name": "恩寵橋與 Clet 街頭藝術", "localName": "Ponte alle Grazie",
+      "lat": 43.76629, "lng": 11.25828, "radius": 80, "mapQuery": "Ponte alle Grazie, Firenze",
+      "image": "images/florence/ponte-grazie.jpg",
+      "headline": "橋邊有個人，正一腳踩向空中",
+      "why": ["從這座橋往西看，可以拍到老橋的完整側面，遊客也少很多。", "橋邊有一個黑色的人，一隻腳已經跨出欄杆。這是法國藝術家 Clet 的作品《普通人》。他想說的是：普通人也有勇氣向前跨一步。"],
+      "highlights": [
+        { "title": "抬頭看交通號誌", "photo": "Clet Abraham street signs Florence", "text": "Clet 最有名的是偷偷改造路標：禁止進入的白色橫槓，變成被小人扛走的木板。他用的是可以撕掉的貼紙，所以不會破壞標誌。走在舊城區，記得一路找。" },
+        { "title": "Clet Studio", "text": "工作室在河對岸的聖尼可洛區，可以買貼紙和 T 恤，通常下午才開，出發前先看營業時間。" }
+      ],
+      "tip": "讓小朋友比賽找改造路標，走路就不會喊累。"
+    },
+    {
+      "id": "museo-galileo", "name": "伽利略博物館", "localName": "Museo Galileo",
+      "lat": 43.76778, "lng": 11.25583, "radius": 28, "mapQuery": "Museo Galileo, Firenze",
+      "headline": "伽利略在這裡，對世界比出中指",
+      "why": ["這裡收藏了伽利略親手用過的望遠鏡。1610 年，他用自製的望遠鏡發現木星旁邊有四顆小星星繞著它轉，證明不是所有東西都繞著地球轉。", "教會不喜歡這個答案，逼他認錯，還把他軟禁到過世。但他說對了。"],
+      "highlights": [
+        { "title": "那根手指", "image": "images/florence/spot-finger.jpg", "text": "玻璃罩裡放著伽利略的手指。1737 年移葬到聖十字聖殿時，崇拜者偷偷留下了這根手指當紀念，而且剛好是中指。" }
+      ],
+      "tip": "就在烏菲茲後面的河邊，適合對科學比對畫更有興趣的人。"
+    },
+    {
+      "id": "bargello", "name": "巴杰羅美術館", "localName": "Museo Nazionale del Bargello",
+      "lat": 43.77037, "lng": 11.25835, "radius": 45, "mapQuery": "Museo Nazionale del Bargello, Firenze",
+      "image": "images/florence/bargello.jpg",
+      "headline": "以前關犯人，現在關著雕像界的明星",
+      "why": ["這棟 13 世紀的建築當過警察局和監獄，中庭以前是行刑的地方。1865 年，它變成義大利最重要的雕塑博物館。", "看完學院美術館的大衛，再來這裡看多納泰羅的大衛，會發現同一個英雄可以完全不一樣。而且這裡人少，可以慢慢看。"],
+      "info": [{ "label": "開放時間", "text": "週二至週日 8:15–18:50，週一休館" }],
+      "links": [{ "label": "官網", "url": "https://bargellomusei.it/en/" }],
+      "tip": "時間不多的話，看一樓的《酒神巴克斯》，再上樓看《大衛》和兩塊比賽銅板。"
+    },
+    {
+      "id": "san-miniato", "name": "聖米尼亞托大殿", "localName": "San Miniato al Monte",
+      "lat": 43.75976, "lng": 11.26473, "radius": 90, "mapQuery": "Basilica di San Miniato al Monte, Firenze",
+      "image": "images/florence/san-miniato.jpg",
+      "headline": "聖人抱著自己的頭，走上了這座山",
+      "why": ["傳說 3 世紀的米尼亞托因為信仰被砍頭，他卻彎腰撿起自己的頭，走過阿諾河，爬上這座山，回到住處才安心死去。後人就在這裡蓋了教堂。", "現在的教堂從 1018 年開始興建，白色和綠色大理石拼成的正面，比米開朗基羅出生還早了四百多年。"],
+      "highlights": [
+        { "title": "地上的十二星座", "image": "images/florence/spot-zodiac.jpg", "text": "教堂地板有一片 1207 年的大理石星座圖，像石頭做的蕾絲。找找看自己的星座。" },
+        { "title": "小木偶的爸爸在隔壁", "photo": "Tomba Collodi Cimitero delle Porte Sante", "text": "旁邊的墓園裡，葬著《木偶奇遇記》的作者科洛迪。" }
+      ],
+      "info": [{ "label": "提醒", "text": "通常 9:30 才開門，中午會休息。早到的話，建議先去米開朗基羅廣場拍照，9:30 再走上來" }],
+      "tip": "階梯很多，請司機開到上面的停車處，長輩會輕鬆很多。"
+    },
+    {
+      "id": "piazzale", "name": "米開朗基羅廣場", "localName": "Piazzale Michelangelo",
+      "lat": 43.76278, "lng": 11.26506, "radius": 110, "mapQuery": "Piazzale Michelangelo, Firenze",
+      "image": "images/florence/piazzale.jpg",
+      "headline": "全佛羅倫斯最好的座位，而且免費",
+      "why": ["1869 年，佛羅倫斯還是首都時，建築師波吉設計了這座觀景平台，想讓每個人都能擁有整座城市的風景。", "早上陽光從側後方照過來，大教堂的紅色圓頂、老橋和阿諾河都會很清楚。"],
+      "highlights": [
+        { "title": "由左到右認地標", "image": "images/florence/spot-florpan2.jpg", "text": "左邊河上有房子的是老橋，中間高高的方塔是舊宮，最大的紅色圓頂是大教堂，右邊白色正面的是聖十字聖殿。這幾天去過的地方全在這裡。" },
+        { "title": "又一個大衛", "photo": "Piazzale Michelangelo bronze David", "text": "廣場中央的青銅大衛是複製品。加上學院美術館的真跡和領主廣場的石雕複製品，三個大衛你都收集到了。" }
+      ],
+      "tip": "大合照請站在欄杆前，讓紅色圓頂落在畫面正中央。"
+    },
+    {
+      "id": "duomo-firenze", "name": "聖母百花大教堂", "localName": "Cattedrale di Santa Maria del Fiore",
+      "lat": 43.77306, "lng": 11.25694, "radius": 65, "mapQuery": "Cattedrale di Santa Maria del Fiore, Firenze",
+      "image": "images/florence/duomo-firenze.jpg",
+      "headline": "先蓋好教堂，才發現沒人會蓋屋頂",
+      "why": ["1296 年動工時，大家把洞留得超級大，相信以後總會有人想出辦法。結果教堂頂上開著一個四十幾公尺寬的大洞，等了一百多年。", "後來一個脾氣很差的金匠布魯內萊斯基說他會，卻不肯透露方法。他用了四百多萬塊磚，沒有架設支撐整個圓頂的木架，就蓋出至今仍是世界最大的磚造圓頂。"],
+      "highlights": [
+        { "title": "倒著走的時鐘", "image": "images/florence/spot-clock.jpg", "text": "進門後回頭看入口上方，有一座 1443 年由烏切洛畫的大鐘。它有 24 小時，指針卻是逆時針走，而且從日落開始算第一個小時。你能看出現在是幾點嗎？" },
+        { "title": "一顆蛋贏得的工程", "text": "傳說評審問他怎麼蓋，他拿出一顆蛋說：「誰能讓它立起來，誰就來蓋。」大家都失敗了，他把蛋輕輕敲破底部就立住了。大家抗議這樣誰都會，他說：「如果先告訴你們方法，你們也會說圓頂誰都會蓋。」" },
+        { "title": "正面其實很年輕", "image": "images/florence/spot-duomofacade.jpg", "text": "粉紅、白、綠三色的華麗正面，是 1887 年才完成的，比艾菲爾鐵塔只早兩年。" }
+      ],
+      "info": [
+        { "label": "開放時間", "text": "週一至週六 10:15–15:45，免費入場，但要排隊安檢" },
+        { "label": "服裝", "text": "請遮住肩膀和膝蓋" }
+      ],
+      "links": [{ "label": "官網", "url": "https://duomo.firenze.it/en/home" }],
+      "tip": "10:15 開門，早點排隊。站在外面右後方，可以同時看到阿諾爾福的教堂主體和布魯內萊斯基的圓頂。"
+    },
+    {
+      "id": "giotto-tower", "name": "喬托鐘樓", "localName": "Campanile di Giotto",
+      "lat": 43.7729, "lng": 11.25565, "radius": 25, "mapQuery": "Campanile di Giotto, Firenze",
+      "image": "images/florence/giotto-tower.jpg",
+      "headline": "畫家設計的塔，自己卻只看到一層樓",
+      "why": ["喬托是當時最有名的畫家，67 歲左右才接下這座塔。他把它當成一幅畫來設計，用粉紅、白、綠三色大理石上色。", "可惜他三年後就過世了，只看到最底層完工。後面兩位建築師接手，才在 1359 年把將近 85 公尺高的塔蓋完。"],
+      "highlights": [
+        { "title": "越上面，窗戶越大", "image": "images/florence/spot-giotto.jpg", "text": "從下往上看，窗戶一層比一層大、一層比一層多。這樣從地面看起來比例才剛好，塔也變得更輕巧。" },
+        { "title": "底層的石頭漫畫", "photo": "Giotto campanile hexagonal reliefs", "text": "最下面一圈六角形浮雕刻著種田、織布、航海、行醫，還有亞當和夏娃，是中世紀版的「職業介紹」。" }
+      ],
+      "tip": "要登頂得爬 414 階，沒有電梯。站在下面看浮雕，就很值得。"
+    },
+    {
+      "id": "battistero", "name": "聖喬瓦尼洗禮堂", "localName": "Battistero di San Giovanni",
+      "lat": 43.7731, "lng": 11.255, "radius": 32, "mapQuery": "Battistero di San Giovanni, Firenze",
+      "image": "images/florence/battistero.jpg",
+      "headline": "但丁在這裡受洗，也夢想回到這裡",
+      "why": ["這座八角形建築比對面的大教堂還老，以前每個佛羅倫斯小孩都在這裡受洗，包括但丁。他被放逐後，還在《神曲》裡寫到，盼望有一天能回到這裡戴上詩人的桂冠。", "它最厲害的是門和天花板：一扇門花了 27 年，一片金色天花板則嚇壞了好幾代人。"],
+      "info": [
+        { "label": "提醒", "text": "天花板馬賽克正在大修，預計到 2028 年。裡面有高大的鷹架，可能看不到完整的天花板。只看外面的天國之門不用門票" }
+      ],
+      "links": [{ "label": "修復說明", "url": "https://duomo.firenze.it/en/home" }],
+      "tip": "天國之門在面向大教堂的那一側，門前常擠滿人，等旅行團離開再靠近。"
+    },
+    {
+      "id": "casa-dante", "name": "但丁故居", "localName": "Museo Casa di Dante",
+      "lat": 43.77109, "lng": 11.25705, "radius": 35, "mapQuery": "Museo Casa di Dante, Firenze",
+      "image": "images/florence/casa-dante.jpg",
+      "headline": "他把討厭的人，都寫進了地獄",
+      "why": ["但丁一家以前就住在這附近，現在這棟是 20 世紀初重建的。他因為政治鬥爭被趕出佛羅倫斯，再也沒有回來。", "於是他寫了《神曲》，把許多政敵和貪心的教宗安排到地獄的不同樓層。更重要的是，他不用拉丁文，而用佛羅倫斯人說的話來寫，後來就成了現代義大利文的基礎。"],
+      "highlights": [
+        { "title": "旁邊有一座愛情小教堂", "image": "images/florence/spot-beatrice.jpg", "text": "隔壁巷子的聖瑪格麗特教堂，和但丁一生暗戀的貝雅特麗齊有關。據說很多人會留紙條給她，請她幫忙解決感情問題。" },
+        { "title": "找地上的但丁", "photo": "Dante profile paving stone Casa di Dante Firenze", "text": "故居前的小廣場，有塊鋪路石看起來像但丁的側臉。灑一點水會更清楚。" }
+      ],
+      "info": [{ "label": "冬季開放", "text": "週二至週五 10:00–17:00，週末到 18:00，週一休館" }],
+      "tip": "時間不夠的話，看外觀和小廣場就好。"
+    }
+  ],
+  "dishes": [
+    {
+      "name": "佛羅倫斯夾餅", "localName": "Schiacciata",
+      "text": "外脆內軟的扁麵包，夾進火腿、起司和松露醬。適合剛走出美術館、腿很痠又很餓的時候。",
+      "shops": [
+        { "name": "All'Antico Vinaio（學院美術館附近）", "address": "Piazza San Marco 一帶", "mapQuery": "All'Antico Vinaio, Piazza San Marco, Firenze", "note": "從學院美術館走過去很近。" },
+        { "name": "All'Antico Vinaio（本店）", "address": "Via dei Neri 65r", "mapQuery": "All'Antico Vinaio, Via dei Neri 65r, Firenze", "note": "全城最紅的夾餅店，近聖十字聖殿和烏菲茲，招牌是 La Favolosa。常大排長龍，避開正中午會輕鬆一點。" },
+        { "name": "Pino's Sandwiches", "address": "Via Giuseppe Verdi 36r", "mapQuery": "Pino's Sandwiches - Salumeria Verdi, Firenze", "note": "聖十字聖殿附近的家庭小店，隊伍太長時的好選擇。" },
+        { "name": "'Ino", "address": "Via dei Georgofili", "mapQuery": "'Ino, Via dei Georgofili, Firenze", "note": "就在烏菲茲旁的小巷裡，走精緻路線，大多只開中午。" },
+        { "name": "I Fratellini", "address": "Via dei Cimatori 38r", "mapQuery": "I Fratellini, Via dei Cimatori 38r, Firenze", "note": "1875 年開到現在的小窗口，約有 30 種口味。沒有正式座位，學當地人站在路邊吃。" }
+      ]
+    },
+    {
+      "name": "牛肚包", "localName": "Lampredotto",
+      "text": "用牛的第四個胃慢燉到軟嫩，切碎夾進麵包，再淋上綠醬或辣醬。這是佛羅倫斯人的銅板美食，喜歡滷味的人多半會愛上。",
+      "shops": [
+        { "name": "Nerbone", "address": "中央市場一樓", "mapQuery": "Nerbone, Mercato Centrale, Firenze", "note": "1872 年開業的老攤位，下午就收攤，到市場請先來這裡。" },
+        { "name": "Trippaio del Porcellino", "address": "Piazza del Mercato Nuovo", "mapQuery": "Trippaio del Porcellino, Piazza del Mercato Nuovo, Firenze", "note": "就在野豬噴泉旁邊，建議帶現金。" }
+      ]
+    },
+    {
+      "name": "佛羅倫斯大牛排", "localName": "Bistecca alla Fiorentina",
+      "text": "厚切帶骨、炭火快烤，外面焦香、裡面是紅的。通常一份 800 公克到 1.2 公斤，兩人以上分著吃。不敢吃生的人，建議改點別的。",
+      "shops": [
+        { "name": "Il Grande Nuti Trattoria", "address": "Borgo San Lorenzo 一帶", "mapQuery": "Il Grande Nuti Trattoria, Firenze", "note": "人多請先訂位，並事先確認牛排的份數和價格。" },
+        { "name": "Buca Mario", "address": "Piazza degli Ottaviani 16r", "mapQuery": "Buca Mario, Piazza degli Ottaviani 16r, Firenze", "note": "1886 年創立的老餐廳，在新聖母大殿附近，適合當備案。" }
+      ]
+    },
+    {
+      "name": "冰淇淋與阿芙佳朵", "localName": "Gelato e Affogato",
+      "text": "冰淇淋中間挖一個洞，倒進熱濃縮咖啡，冷熱苦甜一次到位。",
+      "shops": [
+        { "name": "Vivoli", "address": "Via Isola delle Stinche 7r", "mapQuery": "Vivoli, Via Isola delle Stinche 7r, Firenze", "note": "聖十字聖殿附近，1929 年開業的老店，近年因阿芙佳朵在網路爆紅，要有排隊的心理準備。" }
+      ]
+    },
+    {
+      "name": "百年咖啡館", "localName": "Caffè storici",
+      "text": "站著喝是當地人的快充，坐著喝是遊客的享受。義大利人過了中午就很少點卡布奇諾，不過你想喝就喝，沒關係。",
+      "shops": [
+        { "name": "Caffè Gilli", "address": "共和廣場", "mapQuery": "Caffè Gilli, Piazza della Repubblica, Firenze", "note": "1733 年創立，佛羅倫斯最老的咖啡館之一，甜點櫃很難抗拒。" },
+        { "name": "Caffè Concerto Paszkowski", "address": "共和廣場", "mapQuery": "Caffè Concerto Paszkowski, Firenze", "note": "以前是作家和藝術家的聚會所。" },
+        { "name": "Rivoire", "address": "領主廣場", "mapQuery": "Rivoire, Piazza della Signoria, Firenze", "note": "1872 年由皇室巧克力師傅創立，招牌是熱巧克力。" }
+      ]
+    }
+  ]
+}

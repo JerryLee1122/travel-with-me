@@ -1,0 +1,487 @@
+{
+  "images/verona/spot-ladder2.jpg": { "author": "creator-bz. The original uploader was FiatLUX at German Wikipedia.", "licence": "標示作者即可使用", "url": "https://commons.wikimedia.org/wiki/File:Scaliger_detail.JPG" },
+  "images/verona/spot-pontepietra3.jpg": { "author": "Zairon", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Verona_Ponte_Pietra_02.jpg" },
+  "images/verona/spot-pietratower.jpg": { "author": "Giacomo Augusto at Italian Wikipedia", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:TorrettaPontePietra_Verona.JPG" },
+  "images/verona/spot-madonna.jpg": { "author": "José Luiz", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Madonna_Verona_-_Verona_2016.jpg" },
+  "images/verona/spot-costa.jpg": { "author": "Son of Groucho from Scotland", "licence": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Arco_della_Costa_2_(10625676465).jpg" },
+  "images/verona/spot-lamberti.jpg": { "author": "Garonzi Stefania", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Piazza_dei_Signori_e_Torre_Lamberti.jpg" },
+  "images/verona/spot-letters.jpg": { "author": "Tpenton00", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Love_letters_to_Juliet.jpg" },
+  "images/verona/spot-arena2.jpg": { "author": "José Luiz", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Arena_interior_-_Verona_2016_(2).jpg" },
+  "images/verona/spot-merlon.jpg": { "author": "Uhooep", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Castelvecchio_(Verona).jpg" },
+  "images/dolomites/spot-sassolungo.jpg": { "author": "Rüdiger Kratz, St. Ingbert, bei Nennung des Bildautors \"gemeinfrei\"", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Langkofel-von-Stevia_4653.jpg" },
+  "images/florence/spot-lampredotto.jpg": { "author": "Lamacchiacosta", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Panino_lampredotto.jpg" },
+  "images/florence/spot-carousel.jpg": { "author": "Jorge Royan", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Florence_-_7018.jpg" },
+  "images/florence/spot-primavera.jpg": { "author": "Francesco Bini", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Pietro_Francavilla,_Primavera,_1593_02.jpg" },
+  "images/florence/spot-vasari.jpg": { "author": "Armin Kleiner", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Vasari_corridor_and_Ponte_Vecchio_seen_from_the_Uffizi.jpg" },
+  "images/florence/spot-porcnose.jpg": { "author": "Rufus46", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Il_Porcellino_Mercato_Nuovo_Florenz-3.jpg" },
+  "images/florence/spot-dantemilan.jpg": { "author": "Wikibusters", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Statue_of_Dante_Alighieri_(Uffizi).jpg" },
+  "images/florence/spot-savonarola.jpg": { "author": "Photograph by Greg O'Beirne", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:SavonarolaPlaque_gobeirne.jpg" },
+  "images/florence/spot-sala.jpg": { "author": "sailko", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Salone_dei_cinquecento,_veduta_01.JPG" },
+  "images/florence/spot-dantemask.jpg": { "author": "Sailko", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Appartamento_dei_priori,_maschera_di_dante_(falso_dei_primi_del_novecento).JPG" },
+  "images/florence/spot-finger.jpg": { "author": "ThePhotoGraphIc", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Galileo%27s_finger.jpg" },
+  "images/florence/spot-zodiac.jpg": { "author": "Rufus46", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:San_Miniato_al_Monte_Fussboden_Florenz-01.jpg" },
+  "images/florence/spot-florpan2.jpg": { "author": "Rufus46", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Blick_vom_Piazzale_Michelangelo_auf_Florenz-2.jpg" },
+  "images/florence/spot-clock.jpg": { "author": "Rufus46", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Uhr_Dom_Florenz-01.jpg" },
+  "images/florence/spot-duomofacade.jpg": { "author": "Cosmos1972", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Florence_Cathedral_Facade.jpg" },
+  "images/florence/spot-giotto.jpg": { "author": "Joanbanjo", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Campanile_de_Giotto_des_de_baix,_Flor%C3%A8ncia.JPG" },
+  "images/florence/spot-beatrice.jpg": { "author": "Francesco Bini", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Santa_Margherita_dei_Cerchi,_interno_01.jpg" },
+  "images/milan/spot-madonnina2.jpg": { "author": "Emilio Garcia", "licence": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Madonnina1.jpg" },
+  "images/milan/spot-glass.jpg": { "author": "Carlo Dell'Orto", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,_Vetrata_del_Vecchio_Testamento,_navata_destra,_XV_secolo_02.JPG" },
+  "images/milan/spot-sunbeam.jpg": { "author": "Alaexis", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Sun_beam_approaching_the_meridional_line_in_the_Duomo_(Milan).jpg" },
+  "images/milan/spot-lily.jpg": { "author": "Giovanni Dall'Orto", "licence": "標示作者即可使用", "url": "https://commons.wikimedia.org/wiki/File:3502_-_Milano_-_Galleria_Vittorio_Emanuele_-_Stemma_di_Firenze_-_Foto_Giovanni_Dall%27Orto,_22-June-2007.jpg" },
+  "images/milan/spot-toti.jpg": { "author": "Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Toti_Museo_scienza_e_tecnologia_Milano.jpg" },
+  "images/pisa/spot-lamp.jpg": { "author": "Tangopaso", "licence": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Pisa_cathedral_-_Galileo_lamp.jpg" },
+  "images/pisa/spot-lizard.jpg": { "author": "Kaspo", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Lucertola_portafortuna_sulla_porta_del_Duomo_di_Pisa.jpg" },
+  "images/venice/spot-sansimeone.jpg": { "author": "Agugr", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:San_Simeone_Piccolo_Venezia.JPG" },
+  "images/venice/spot-treponti.jpg": { "author": "kallerna", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Burano_Venice_3.jpg" },
+  "images/venice/spot-burtower2.jpg": { "author": "TheRunnerUp", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:2020-10-23_Burano_SanMartino1.jpg" },
+  "images/venice/spot-sospiri.jpg": { "author": "Dimitris Kamaras from Athens, Greece", "licence": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Inside_the_Bridge_of_Sighs_(Ponte_dei_Sospiri),_Venice_(23917397328).jpg" },
+  "images/venice/spot-loggia2.jpg": { "author": "Greg Willis from Denver, CO, usa", "licence": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Palazzo_Ducale_di_Venezia_(4666061449).jpg" },
+  "images/venice/spot-adameve.jpg": { "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Adam_and_Eve_on_Doges_Palace_in_Venice.jpg" },
+  "images/venice/spot-domes.jpg": { "author": "Joanbanjo", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:C%C3%BApules_de_la_bas%C3%ADlica_de_sant_Marc_des_del_campanar_de_sant_Marc,_Ven%C3%A8cia.JPG" },
+  "images/venice/spot-lion.jpg": { "author": "Σπάρτακος", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:San_Mark%27s_lion_in_venice2.JPG" },
+  "images/venice/spot-quadri.jpg": { "author": "Brian &amp; Jaclyn Drum from Chicago, Illinois, United States of America", "licence": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Gran_Caff%C3%A8_Ristorante_Quadri.jpg" },
+  "images/venice/spot-volute.jpg": { "author": "José Luiz", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Detail_-_Santa_Maria_della_Salute_from_Palazzo_Bezzi_-_Venice_2016_(2).jpg" },
+  "images/venice/spot-cat.jpg": { "author": "mickamroch", "licence": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Cat_on_top_of_paperwork_and_books.jpg" },
+  "images/venice/spot-books3.jpg": { "author": "Jan Mellström mrjane", "licence": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Backyard_of_an_antique_store_(Unsplash).jpg" },
+  "images/venice/spot-rialtoview.jpg": { "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Canal_Grande_from_Rialto_Bridge_Venice.jpg" },
+  "images/venice/spot-cicchetti.jpg": { "author": "Benreis", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Cicchetti_Venezia_(1).jpg" },
+  "images/venice/spot-tintoretto.jpg": { "author": "Jacopo Tintoretto", "licence": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Tintoretto,_Jacopo_-_Ultima_cena_-_San_Giorgio_Maggiore.jpg" },
+  "images/venice/spot-sgview.jpg": { "author": "Sailko", "licence": "CC BY 3.0", "url": "https://commons.wikimedia.org/wiki/File:Venezia,_san_giorgio_maggiore,_vista_dal_campanile_10_san_marco.jpg" },
+  "images/venice/spot-traghetto.jpg": { "author": "Wilfredo Rodríguez (Wilfredor)", "licence": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Traghetto_Santa_Sofia_and_Ca%27_Sagredo_on_the_Grand_Canal,_Venice.JPG" },
+  "images/venice/spot-milion.jpg": { "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Arco_romanico_e_porticato_del_teatro_Corte_seconda_del_Milion_Venezia.jpg" },
+  "images/verona/spot-dante.jpg": { "author": "Didier Descouens", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Monument_to_Dante_(Verona).jpg" },
+  "images/verona/spot-scaligere.jpg": { "author": "Maurizio Moro5153", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Arche_Scaligere_in_alto.jpg" },
+  "images/florence/spot-porcbase.jpg": { "author": "User:Mattes", "licence": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Florenz,_Replika_vom_%22Il_porcellino%22_(Wildschwein)_-_Gatter.jpg" },
+  "images/venice/spot-pescaria.jpg": { "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Pescaria_Rialto_Venice.jpg" },
+  "images/milan/bull.jpg": {
+  "author": "Giovanni Dall'Orto",
+  "licence": "標示作者即可使用",
+  "url": "https://commons.wikimedia.org/wiki/File:3494_-_Milano_-_Galleria_Vittorio_Emanuele_-_Stemma_di_Torino_-_Foto_Giovanni_Dall%27Orto,_22-June-2007.jpg"
+  },
+  "images/dolomites/seceda.jpg":  {
+  "author":  "Stch2022",
+  "licence":  "CC BY 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:The_famous_Sec%C3%ABda-Alm_Ridgeline_located_in_South_Tyrol,_Italy.jpg"
+  },
+  "images/dolomites/ortisei.jpg":  {
+  "author":  "Wolfgang Moroder",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Urtij%C3%ABi_cun_l_Sela_Y_Saslonch_da_Tlesura.jpg"
+  },
+  "images/dolomites/alpe-di-siusi.jpg":  {
+  "author":  "Wolfgang Moroder",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Saslonch_udu_da_Mont_de_Seuc.jpg"
+  },
+  "images/dolomites/ranui.jpg":  {
+  "author":  "Matthias Süßen",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Johanneskapelle_(Villn%C3%B6%C3%9F)-2026-01-msu-1-2.jpg"
+  },
+  "images/dolomites/resciesa.jpg":  {
+  "author":  "Wolfgang Moroder",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Geisler_and_Sec%C3%ABda_from_Resciesa.JPG"
+  },
+  "images/dolomites/otzi.jpg":  {
+  "author":  "Hubert Berberich (HubiB)",
+  "licence":  "CC BY 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:BozenArchMuseum.jpg"
+  },
+  "images/dolomites/walther.jpg":  {
+  "author":  "Mattes",
+  "licence":  "公有領域",
+  "url":  "https://commons.wikimedia.org/wiki/File:Bozen_Waltherplatz.jpg"
+  },
+  "images/dolomites/bolzano-duomo.jpg":  {
+  "author":  "Tuxyso",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Dom_Maria_Himmelfahrt_Bozen_2015.jpg"
+  },
+  "images/florence/accademia.jpg":  {
+  "author":  "Rhododendrites",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:David_at_the_Galleria_dell%27Accademia_(61351).jpg"
+  },
+  "images/florence/mercato.jpg":  {
+  "author":  "Sailko",
+  "licence":  "CC BY 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Mercato_centrale_di_san_lorenzo_01.jpg"
+  },
+  "images/florence/medici.jpg":  {
+  "author":  "Richardfabi",
+  "licence":  "公有領域",
+  "url":  "https://commons.wikimedia.org/wiki/File:Medicibib.jpg"
+  },
+  "images/florence/repubblica.jpg":  {
+  "author":  "Gryffindor、Roland Geider",
+  "licence":  "CC BY 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Piazza_Repubblica_Firenze_Apr_2008_(1)-Piazza_Repubblica_Firenze_Apr_2008.jpg"
+  },
+  "images/florence/santa-trinita.jpg":  {
+  "author":  "Jay Stewart",
+  "licence":  "CC BY-SA 2.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Ponte_Santa_Trinita_seen_from_Ponte_Vecchio.jpg"
+  },
+  "images/florence/ponte-vecchio.jpg":  {
+  "author":  "Ingo Mehling",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_from_Ponte_alle_Grazie.jpg"
+  },
+  "images/florence/ferragamo.jpg":  {
+  "author":  "Mattes",
+  "licence":  "公有領域",
+  "url":  "https://commons.wikimedia.org/wiki/File:Museo_Salvatore_Ferragamo.jpg"
+  },
+  "images/florence/porcellino.jpg":  {
+  "author":  "sailko",
+  "licence":  "CC BY 2.5",
+  "url":  "https://commons.wikimedia.org/wiki/File:Porcellino_di_pietro_tacca,_originale_02.JPG"
+  },
+  "images/florence/santa-croce.jpg":  {
+  "author":  "Diego Delso",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_la_Santa_Cruz,_Florencia,_Italia,_2022-09-18,_DD_95.jpg"
+  },
+  "images/florence/pazzi.jpg":  {
+  "author":  "MenkinAlRire",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Florence,_Santa_Croce,_Cappella_dei_Pazzi,_1440s-70s.jpg"
+  },
+  "images/florence/signoria.jpg":  {
+  "author":  "Zolli",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Piazza_Signoria_-_Firenze.jpg"
+  },
+  "images/florence/palazzo-vecchio.jpg":  {
+  "author":  "Francesco Bini",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Piazza_della_signoria,_palazzo_vecchio,_veduta_01.jpg"
+  },
+  "images/florence/ponte-grazie.jpg":  {
+  "author":  "sailko",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Ponte_alle_grazie_visto_dal_fiume_01.jpg"
+  },
+  "images/florence/bargello.jpg":  {
+  "author":  "Fryslan0109",
+  "licence":  "公有領域",
+  "url":  "https://commons.wikimedia.org/wiki/File:Bargello_Courtyard_2007.jpg"
+  },
+  "images/florence/san-miniato.jpg":  {
+  "author":  "Benjamín Núñez González",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:San_Miniato_al_Monte,_exterior,_Florencia,_Italia,_2019_01_cropped.jpg"
+  },
+  "images/florence/piazzale.jpg":  {
+  "author":  "Michael Wittwer",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Blick_auf_und_vom_Piazzale_Michelangelo_(LM28908).jpg"
+  },
+  "images/florence/duomo-firenze.jpg":  {
+  "author":  "Gary Campbell-Hall",
+  "licence":  "CC BY 2.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg"
+  },
+  "images/florence/giotto-tower.jpg":  {
+  "author":  "Thermos",
+  "licence":  "CC BY-SA 2.5",
+  "url":  "https://commons.wikimedia.org/wiki/File:CampanileGiotto-01.jpg"
+  },
+  "images/florence/battistero.jpg":  {
+  "author":  "Bradley Weber",
+  "licence":  "CC BY 2.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Baptistery,_Florence.jpg"
+  },
+  "images/florence/casa-dante.jpg":  {
+  "author":  "Gianni Careddu",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Firenze,_casa_di_Dante_(05).jpg"
+  },
+  "images/milan/grazie.jpg":  {
+  "author":  "Marcin Białek",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Santa_Maria_delle_Grazie_Milan_2013.jpg"
+  },
+  "images/milan/piazza-duomo.jpg":  {
+  "author":  "kuhnmi",
+  "licence":  "CC BY 2.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Piazza_del_Duomo_-_kuhnmi.jpg"
+  },
+  "images/milan/duomo-milano.jpg":  {
+  "author":  "Jiuguang Wang",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg"
+  },
+  "images/milan/galleria.jpg":  {
+  "author":  "Marco Pagani",
+  "licence":  "CC BY 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Galleria_Milano_(179532365).jpeg"
+  },
+  "images/milan/leonardo-museum.jpg":  {
+  "author":  "Paolo Soave",
+  "licence":  "CC BY 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Chiostri_del_Museo_Nazionale_Scienza_e_Tecnologia_Leonardo_da_Vinci.jpg"
+  },
+  "images/pisa/pisa-tower.jpg":  {
+  "author":  "Arne Müseler",
+  "licence":  "CC BY-SA 3.0 de",
+  "url":  "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg"
+  },
+  "images/pisa/pisa-duomo.jpg":  {
+  "author":  "PaestumPaestum",
+  "licence":  "CC BY 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:View_of_the_Cathedral_facade_from_the_Baptistry_(Pisa).jpg"
+  },
+  "images/pisa/pisa-battistero.jpg":  {
+  "author":  "PaestumPaestum",
+  "licence":  "CC BY 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:The_Baptistery_in_Pisa_Italy.jpg"
+  },
+  "images/venice/santa-lucia.jpg":  {
+  "author":  "Mister No",
+  "licence":  "CC BY 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Stazione_di_Venezia_Santa_Lucia_-_panoramio_-_Mister_No_(1).jpg"
+  },
+  "images/venice/burano.jpg":  {
+  "author":  "kallerna",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Burano_Venice_17.jpg"
+  },
+  "images/venice/murano.jpg":  {
+  "author":  "Wittylama",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Murano_sunset.JPG"
+  },
+  "images/venice/sospiri.jpg":  {
+  "author":  "Didier Descouens",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Antonio_Contin_-_Ponte_dei_sospiri_(Venice).jpg"
+  },
+  "images/venice/ducale.jpg":  {
+  "author":  "Didier Descouens",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:(Venice)_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg"
+  },
+  "images/venice/campanile-marco.jpg":  {
+  "author":  "Orlando Paride",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Campanile_of_St._Mark%27s_Basilica_-_remote_view.jpg"
+  },
+  "images/venice/piazza-marco.jpg":  {
+  "author":  "Matthias Süßen",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_(Venice)_at_night-msu-2021-6449-.jpg"
+  },
+  "images/venice/clocktower.jpg":  {
+  "author":  "kallerna",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:St_Mark%27s_Clocktower_2.jpg"
+  },
+  "images/venice/basilica-marco.jpg":  {
+  "author":  "Zairon",
+  "licence":  "公有領域",
+  "url":  "https://commons.wikimedia.org/wiki/File:Venezia_Basilica_di_San_Marco_Fassade_2.jpg"
+  },
+  "images/venice/horses.jpg":  {
+  "author":  "Tteske、Morn",
+  "licence":  "公有領域",
+  "url":  "https://commons.wikimedia.org/wiki/File:Horses_of_Basilica_San_Marco_bright.jpg"
+  },
+  "images/venice/salute.jpg":  {
+  "author":  "Wolfgang Moroder",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_from_Hotel_Monaco.jpg"
+  },
+  "images/venice/acqua-alta.jpg":  {
+  "author":  "Davide Mauro",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Libreria_Acqua_Alta_04.jpg"
+  },
+  "images/venice/rialto.jpg":  {
+  "author":  "kallerna",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Rialto_2025_4.jpg"
+  },
+  "images/venice/san-giorgio.jpg":  {
+  "author":  "Didier Descouens",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Giorgio_Maggiore_(Venice).jpg"
+  },
+  "images/venice/ponte-accademia.jpg":  {
+  "author":  "Didier Descouens",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Accademia_bridge_in_Venice_(South_East_exposure).jpg"
+  },
+  "images/verona/castel-san-pietro.jpg":  {
+  "author":  "Adert",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Castel_San_Pietro_(Verona)_08.jpg"
+  },
+  "images/verona/ponte-pietra.jpg":  {
+  "author":  "Raphael Andres",
+  "licence":  "CC BY 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Verona_(119277577).jpeg"
+  },
+  "images/verona/erbe.jpg":  {
+  "author":  "Didier Descouens",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Piazza_delle_Erbe_(Verona).jpg"
+  },
+  "images/verona/signori.jpg":  {
+  "author":  "Didier Descouens",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Piazza_dei_Signori_(Verona).jpg"
+  },
+  "images/verona/giulietta.jpg":  {
+  "author":  "Andrea Bertozzi",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Casa_di_Giulietta_(2).jpg"
+  },
+  "images/verona/arena.jpg":  {
+  "author":  "Claconvr",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Arena-XE3F2406a.jpg"
+  },
+  "images/verona/castelvecchio.jpg":  {
+  "author":  "Arne Müseler",
+  "licence":  "CC BY-SA 3.0 de",
+  "url":  "https://commons.wikimedia.org/wiki/File:Italy_-_Verona_-_Ponte_Scaligero.jpg"
+  },
+  "images/florence/david.jpg":  {
+  "author":  "Jörg Bittner Unna",
+  "licence":  "CC BY 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU004.jpg"
+  },
+  "images/florence/young-slave.jpg":  {
+  "author":  "Jörg Bittner Unna",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:%27Young_Slave%27_by_Michelangelo_-_JBU_02.jpg"
+  },
+  "images/florence/sabine-plaster.jpg":  {
+  "author":  "Andy Montgomery",
+  "licence":  "CC BY-SA 2.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Giambologna,_Rape_of_the_Sabine_Women,_Galleria_dell%E2%80%99_Accademia,_Florence,_Italy.jpg"
+  },
+  "images/florence/donatello-david.jpg":  {
+  "author":  "MenkinAlRire",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Donatello,_David,_bronze,_1435-40,_Florence,_Bargello,_detail.jpg"
+  },
+  "images/florence/pitti.jpg":  {
+  "author":  "Michelangelo",
+  "licence":  "公有領域",
+  "url":  "https://commons.wikimedia.org/wiki/File:Michelangelo,_tondo_pitti.jpg"
+  },
+  "images/florence/isaac.jpg":  {
+  "author":  "MenkinAlRire",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Ghiberti_and_Brunelleschi,_Sacrifice_of_Isaac,_competition_reliefs,_1401-2,_Bargello,_Florence.jpg"
+  },
+  "images/florence/mercury.jpg":  {
+  "author":  "Rufus46",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Mercurio_volante,_Giambologna,_Bargello_Florenz-01.jpg"
+  },
+  "images/florence/gates.jpg":  {
+  "author":  "Sailko",
+  "licence":  "CC BY 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Lorenzo_ghiberti,_porta_del_paradiso,_1425-52,_00.JPG"
+  },
+  "images/florence/battistero-gates-jacob.jpg":  {
+  "author":  "Yair Haklai",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Lorenzo_Ghiberti-Isaac_with_Esau_and_Jacob-The_Gates_of_Paradise-Original-Museo_dell%27Opera_del_Duomo.jpg"
+  },
+  "images/florence/bapt-mosaic.jpg":  {
+  "author":  "MatthiasKabel",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Florence_baptistery_ceiling_mosaic_14493px.jpg"
+  },
+  "images/florence/battistero-mosaic-christ.jpg":  {
+  "author":  "Jebulon",
+  "licence":  "CC0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Christ_in_majesty_florence_baptistry.jpg"
+  },
+  "images/florence/battistero-mosaic-inferno.jpg":  {
+  "author":  "Sailko",
+  "licence":  "CC BY 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_(attr.),_inferno,_dal_1225,_05.JPG"
+  },
+  "images/florence/last-judgment.jpg":  {
+  "author":  "Paolo Villa",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:03_2015_Giudizio_Universale-Cristo-Giorgio_Vasari-Federico_Zuccari-Cupola-Santa_Maria_del_Fiore_(Firenze)_Photo_Paolo_Villa_FOTO9275bis.JPG"
+  },
+  "images/florence/dante-fresco.jpg":  {
+  "author":  "Domenico di Michelino / After Alesso Baldovinetti",
+  "licence":  "公有領域",
+  "url":  "https://commons.wikimedia.org/wiki/File:Dante_Domenico_di_Michelino.jpg"
+  },
+  "images/milan/bartolomeo.jpg":  {
+  "author":  "Frank Schulenburg",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:San_Bartolomeo_Flayed,_Duomo,_Milano_(1562).jpg"
+  },
+  "images/milan/last-supper.jpg":  {
+  "author":  "Leonardo da Vinci",
+  "licence":  "公有領域",
+  "url":  "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
+  },
+  "images/florence/princes.jpg":  {
+  "author":  "Rufus46",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Cappella_dei_Principi_Cappelle_Medicee_Florenz-1.jpg"
+  },
+  "images/florence/giuliano.jpg":  {
+  "author":  "Michelangelo",
+  "licence":  "公有領域",
+  "url":  "https://commons.wikimedia.org/wiki/File:Michelangelo,_tomba_di_giuliano,_duca_di_nemours.jpg"
+  },
+  "images/florence/medici-giuliano-night.jpg":  {
+  "author":  "Michelangelo",
+  "licence":  "公有領域",
+  "url":  "https://commons.wikimedia.org/wiki/File:Sagrestia_nuova,_notte,_01.jpg"
+  },
+  "images/florence/dante-cenotaph.jpg":  {
+  "author":  "MenkinAlRire",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Cenotaph_for_Dante,_1829,_Santa_Croce,_Florence.jpg"
+  },
+  "images/florence/machiavelli.jpg":  {
+  "author":  "MenkinAlRire",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Innocenzo_Spinazzi,_Monumental_tomb_of_Niccol%C3%B2_Machiavelli,_1787,_Santa_Croce,_Florence.jpg"
+  },
+  "images/florence/cavalcanti.jpg":  {
+  "author":  "MenkinAlRire",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Donatello,_Cavalcanti_Altar,_c1433-35,_Santa_Croce,_Florence.jpg"
+  },
+  "images/florence/perseus.jpg":  {
+  "author":  "Morio",
+  "licence":  "CC BY-SA 3.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Perseus_(Benvenuto_Cellini)_2013_February.jpg"
+  },
+  "images/florence/sabine.jpg":  {
+  "author":  "Thermos",
+  "licence":  "CC BY-SA 2.5",
+  "url":  "https://commons.wikimedia.org/wiki/File:Giambologna_sabine.jpg"
+  },
+  "images/florence/neptune.jpg":  {
+  "author":  "Francesco Bini",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Firenze,_fontana_del_nettuno_(dopo_il_restauro_del_2020)_di_giorno,_01.jpg"
+  },
+  "images/uffizi/magi.jpg":  {
+  "author":  "Justin Benttinen",
+  "licence":  "CC BY-SA 4.0",
+  "url":  "https://commons.wikimedia.org/wiki/File:Adoration_of_the_Magi_(Leonardo).jpg"
+  },
+  "images/uffizi/raphael.jpg":  {
+  "author":  "Raphael",
+  "licence":  "公有領域",
+  "url":  "https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio.jpg"
+  }
+}

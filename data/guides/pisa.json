@@ -1,0 +1,54 @@
+{
+  "id": "pisa",
+  "checked": "2026-12-23",
+  "name": "比薩",
+  "places": [
+    {
+      "id": "pisa-tower", "name": "比薩斜塔", "localName": "Torre di Pisa",
+      "lat": 43.72306, "lng": 10.39639, "radius": 45, "mapQuery": "Torre di Pisa",
+      "image": "images/pisa/pisa-tower.jpg",
+      "headline": "史上最成功的施工失誤",
+      "why": ["1173 年動工，才蓋到第三層，軟軟的地基就開始下沉。接著比薩忙著打仗，工程停了將近一百年。", "沒想到停工反而救了它，土壤有時間慢慢壓實，不然塔早就倒了。復工後，工匠想把上面蓋正一點，所以它不只歪，還微微彎曲，像一根香蕉。"],
+      "highlights": [
+        { "title": "塔是彎的，不只是斜的", "photo": "Leaning Tower of Pisa curved banana shape", "text": "站遠一點看塔的側面，上面幾層的角度和下面不同，那就是工匠當年努力補救的痕跡。" },
+        { "title": "工程師把它「扶正」了一點", "text": "1990 年因為太危險而關閉，工程師從另一側底下慢慢抽土，讓塔回正約 45 公分，2001 年重新開放。他們故意不弄直，畢竟沒有人會來看比薩直塔。" },
+        { "title": "伽利略丟球的故事", "text": "傳說伽利略從塔上丟下兩顆不同重量的球，證明它們會同時落地。這個故事是他的學生寫的，很可能沒有真的發生，但道理是對的。" }
+      ],
+      "tip": "拍推塔照時，拍的人蹲低、離遠一點，手掌對準塔的邊緣。小朋友還可以試試用腳踢、用背扛。"
+    },
+    {
+      "id": "pisa-duomo", "name": "比薩主教座堂", "localName": "Duomo di Pisa",
+      "lat": 43.72328, "lng": 10.39584, "radius": 55, "mapQuery": "Duomo di Pisa",
+      "image": "images/pisa/pisa-duomo.jpg",
+      "headline": "斜塔只是配角，它才是主角",
+      "why": ["大家都來看斜塔，但塔其實只是這座教堂的鐘樓。1064 年，比薩海軍打贏巴勒摩一帶的穆斯林艦隊，帶著滿船戰利品回來，就用這筆錢蓋了教堂。", "黑白條紋、層層小拱廊的樣子，後來被整個托斯卡尼模仿，還有自己的名字，叫「比薩羅馬式」。"],
+      "highlights": [
+        { "title": "伽利略和搖晃的吊燈", "image": "images/pisa/spot-lamp.jpg", "text": "傳說年輕的伽利略做禮拜時，看著吊燈晃來晃去，用脈搏計時，發現不管晃多大，來回時間都差不多。這就是鐘擺的原理。不過現在主殿這盞燈是後來才掛的，他看的應該是另一盞。" },
+        { "title": "魔鬼的爪痕", "photo": "Pisa cathedral devil scratches marble holes", "text": "北側外牆有塊石頭布滿小黑點，傳說是魔鬼想阻止蓋教堂時抓的。據說每次數，數字都不一樣，讓小朋友試試看。" },
+        { "title": "摸亮的蜥蜴", "image": "images/pisa/spot-lizard.jpg", "text": "正門青銅門上藏著小動物，被遊客摸得金光閃閃，據說會帶來好運。" }
+      ],
+      "tip": "教堂免費參觀，但通常要先領時段票，入場前先看現場或官網說明。"
+    },
+    {
+      "id": "pisa-battistero", "name": "比薩洗禮堂與奇蹟廣場", "localName": "Battistero e Piazza dei Miracoli",
+      "lat": 43.72333, "lng": 10.39389, "radius": 60, "mapQuery": "Battistero di San Giovanni, Pisa",
+      "image": "images/pisa/pisa-battistero.jpg",
+      "headline": "全義大利最大的洗禮堂，也一樣是歪的",
+      "why": ["這座圓形建築從 1152 年蓋到 1363 年，花了兩百多年。所以下半部是圓拱的羅馬式，上半部變成尖尖的哥德式，換了好幾代工匠，流行也換了。", "廣場上的白色建築，像人的一生排成一列：在洗禮堂受洗，在教堂結婚禱告，最後葬在旁邊的墓園。"],
+      "highlights": [
+        { "title": "它比斜塔還高一點", "text": "加上頂端的雕像，洗禮堂其實略高於斜塔。而且它也有一點傾斜，只是沒人注意。" },
+        { "title": "會唱歌的建築", "text": "圓頂讓聲音在裡面停留好幾秒，一個人唱幾個音就能變成合唱。工作人員有時候會示範。" }
+      ],
+      "tip": "從洗禮堂這頭往教堂看，三座建築可以一起入鏡，人也比斜塔旁邊少。"
+    }
+  ],
+  "dishes": [
+    {
+      "name": "鷹嘴豆烤餅", "localName": "Cecina",
+      "text": "用鷹嘴豆粉、水和橄欖油烤成的薄餅，外面焦脆、裡面軟嫩。傳說是水手船上的鷹嘴豆粉和油打翻泡了海水，捨不得丟，曬一曬竟然很好吃。",
+      "shops": [
+        { "name": "Pizzeria Il Montino", "address": "Vicolo del Monte 1", "mapQuery": "Pizzeria Il Montino, Pisa", "note": "當地老店，夾在佛卡夏麵包裡最道地。位在老城中心，離斜塔走路約 10 分鐘。" }
+      ]
+    }
+  ]
+}

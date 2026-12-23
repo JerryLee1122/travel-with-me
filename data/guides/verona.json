@@ -1,0 +1,135 @@
+{
+  "id": "verona",
+  "checked": "2026-12-23",
+  "name": "維羅納",
+  "places": [
+    {
+      "id": "castel-san-pietro", "name": "聖彼得城堡觀景台", "localName": "Castel San Pietro",
+      "lat": 45.44802, "lng": 11.00297, "radius": 110, "mapQuery": "Piazzale Castel San Pietro, Verona",
+      "image": "images/verona/castel-san-pietro.jpg",
+      "headline": "先從高處，把整座維羅納收進眼裡",
+      "why": ["維羅納的故事就是從這座山丘開始的，早在羅馬人來之前，這裡就有人居住。現在山頂的大房子不是中世紀城堡，而是 19 世紀奧地利軍隊蓋的兵營。", "站在平台往下看，阿迪傑河像一條緞帶，把紅瓦老城繞了大半圈。先在這裡認路，等一下走進老城就會很有感覺。"],
+      "highlights": [
+        { "title": "找到河上那座雙色橋", "image": "images/verona/spot-pontepietra3.jpg", "text": "正下方一半白、一半紅的橋就是佩雅托橋，也是下一站。" },
+        { "title": "腳下藏著羅馬劇場", "photo": "Teatro Romano Verona", "text": "山坡下方是兩千年前的羅馬劇場，現在夏天還會演出，等於一座劇場用了兩千年。" }
+      ],
+      "tip": "全家福請站在平台欄杆邊，讓河彎和塔樓都入鏡。"
+    },
+    {
+      "id": "ponte-pietra", "name": "佩雅托橋", "localName": "Ponte Pietra",
+      "lat": 45.4477, "lng": 10.9999, "radius": 70, "mapQuery": "Ponte Pietra, Verona",
+      "image": "images/verona/ponte-pietra.jpg",
+      "headline": "從河底撈回來的羅馬橋",
+      "why": ["這是維羅納最老的橋，西元前 100 年就完工了。但 1945 年德軍撤退時，把它炸進了河裡。", "維羅納人不肯放棄，把石頭一塊塊從河底撈起來，在 1957 年照原樣拼回去。你現在踩的，是一幅巨大的立體拼圖。"],
+      "highlights": [
+        { "title": "白色和紅色，差了一千多年", "text": "白色大石塊是古羅馬留下的，紅磚部分是中世紀以後修補的。一眼就能看出它的「年輪」。" },
+        { "title": "橋頭的守衛塔", "image": "images/verona/spot-pietratower.jpg", "text": "靠老城那側的塔是中世紀蓋的，當時過橋可不是想過就能過。" }
+      ],
+      "tip": "過橋後沿著河邊往左右走幾步，就能拍到完整的橋身。"
+    },
+    {
+      "id": "erbe", "name": "百草廣場", "localName": "Piazza delle Erbe",
+      "lat": 45.44306, "lng": 10.99722, "radius": 60, "mapQuery": "Piazza delle Erbe, Verona",
+      "image": "images/verona/erbe.jpg",
+      "headline": "營業了兩千年的市中心",
+      "why": ["羅馬時代，這裡是全城開會、做生意、聊八卦的廣場。兩千年後，它還是在做一樣的事，只是攤位改賣水果和紀念品。", "抬頭看四周的房子，牆上還留著幾百年前的彩色壁畫。以前的維羅納有「彩繪之城」的稱號，整條街就是一座露天美術館。"],
+      "highlights": [
+        { "title": "噴泉上的女士是拼裝的", "image": "images/verona/spot-madonna.jpg", "text": "廣場中央的「維羅納聖母」其實是一尊古羅馬雕像，14 世紀被加上新的頭和手，改行當噴泉女神。" },
+        { "title": "拱門下掛著一根鯨魚骨", "image": "images/verona/spot-costa.jpg", "text": "通往領主廣場的拱門叫 Arco della Costa，下面吊著一根大骨頭。傳說第一個真正正直的人走過去，它就會掉下來。它掛了幾百年，到現在還沒掉。" },
+        { "title": "蘭貝蒂塔", "image": "images/verona/spot-lamberti.jpg", "text": "那座高 84 公尺的塔，是老城最好認的地標。走散了就約在塔下集合。" }
+      ],
+      "tip": "帶小朋友從鯨魚骨下面走過去，看看今天會不會掉下來。"
+    },
+    {
+      "id": "signori", "name": "領主廣場（但丁廣場）", "localName": "Piazza dei Signori",
+      "lat": 45.44347, "lng": 10.99808, "radius": 45, "mapQuery": "Piazza dei Signori, Verona",
+      "image": "images/verona/signori.jpg",
+      "headline": "被家鄉趕走的詩人，在這裡找到避風港",
+      "figure": { "image": "images/verona/spot-dante.jpg", "caption": "但丁像，就站在廣場正中央" },
+      "why": ["廣場中央那位托著下巴沉思的人（就是下面照片這位），是寫下《神曲》的但丁。他因為政治鬥爭被佛羅倫斯永久驅逐，回去就會被處死。", "收留他的，就是統治維羅納的斯卡利傑羅家族。但丁為了報恩，把《神曲》的〈天堂篇〉獻給了領主坎格蘭德。"],
+      "highlights": [
+        { "title": "但丁像 1865 年立", "text": "那一年是他 600 歲冥誕。到了佛羅倫斯的聖十字聖殿，你會看到家鄉人替他準備的墓，不過裡面是空的。" },
+        { "title": "騎在屋頂上的領主", "image": "images/verona/spot-scaligere.jpg", "text": "廣場旁就是斯卡利傑羅家族的墓園。抬頭看最高的尖塔，領主騎著馬站在自己的墓上面，死後也要威風凜凜。" },
+        { "title": "鐵柵欄裡藏著小梯子", "image": "images/verona/spot-ladder2.jpg", "text": "仔細看墓園的鐵柵欄，圓圈正中央是一把把小梯子，因為他們的姓就和「樓梯」有關。" }
+      ],
+      "tip": "這裡比百草廣場安靜，適合坐下來喝杯咖啡。"
+    },
+    {
+      "id": "giulietta", "name": "朱麗葉故居", "localName": "Casa di Giulietta",
+      "lat": 45.44201, "lng": 10.99862, "radius": 40, "mapQuery": "Casa di Giulietta, Verona",
+      "image": "images/verona/giulietta.jpg",
+      "headline": "全世界最有名的「假」陽台",
+      "why": ["朱麗葉是虛構的，莎士比亞也沒有來過維羅納的紀錄。不過這棟中世紀老屋以前屬於 Dal Cappello 家族，聽起來很像朱麗葉的姓「卡帕萊特」，大家就決定相信了。", "那座害全世界心碎的陽台，是 1930 年代整修時才裝上去的。但愛情故事不需要證據，每年還是有無數人來這裡許願。"],
+      "highlights": [
+        { "title": "有人會替朱麗葉回信", "image": "images/verona/spot-letters.jpg", "text": "維羅納有一群志工叫「朱麗葉俱樂部」，專門回覆世界各地寄給朱麗葉的情書，電影《給茱麗葉的信》就是從這裡來的。" }
+      ],
+      "info": [
+        { "label": "提醒", "text": "2026 年 4 月起，連中庭也要預約買票：只看中庭 5 歐元，含室內 12 歐元，入口改在旁邊的 Teatro Nuovo。沒有票的話，從街上看不太到陽台。" }
+      ],
+      "tip": "不買票的話，在門口聽完故事就可以往下一站走了。"
+    },
+    {
+      "id": "mazzini", "name": "馬志尼街", "localName": "Via Mazzini",
+      "lat": 45.44096, "lng": 10.99532, "radius": 60, "mapQuery": "Via Giuseppe Mazzini, Verona",
+      "headline": "逛街時，你正踩著侏羅紀的海底",
+      "why": ["這條徒步街連接百草廣場和圓形競技場，兩邊都是精品和服飾店，是維羅納最熱鬧的購物街。", "但最特別的其實在腳下。維羅納的紅色石材來自遠古海底，裡面藏著菊石化石，也就是恐龍時代像鸚鵡螺的動物。"],
+      "highlights": [
+        { "title": "低頭找螺旋", "photo": "Verona ammonite pavement Via Mazzini", "text": "在紅色或粉紅色的石板上，找一圈一圈的螺旋紋路。讓小朋友比賽誰先找到第一個化石。" }
+      ],
+      "tip": "地面磨得很光滑，下雨天請長輩放慢腳步。"
+    },
+    {
+      "id": "arena", "name": "維羅納圓形競技場", "localName": "Arena di Verona",
+      "lat": 45.43889, "lng": 10.99444, "radius": 110, "mapQuery": "Arena di Verona, Piazza Bra, Verona",
+      "image": "images/verona/arena.jpg",
+      "headline": "比羅馬競技場更老，而且還在上班",
+      "why": ["它大約在西元 30 年完工，比羅馬競技場早了約 50 年。當時能坐三萬人，等於把整座城的人都塞進來看角鬥士。", "羅馬那座已經退休成遺跡，維羅納這座卻還在營業。1913 年為了紀念作曲家威爾第，這裡演出《阿依達》，從此成為世界最大的露天歌劇院之一。"],
+      "highlights": [
+        { "title": "外面那段孤單的高牆", "photo": "Arena di Verona Ala", "text": "競技場外側有一小段三層樓高的拱牆，叫做「翼牆」。原本整圈都這麼高，1117 年大地震後只剩下這四個拱。" },
+        { "title": "坐上兩千年的看台", "image": "images/verona/spot-arena2.jpg", "text": "冬天沒有舞台遮住，可以看到完整的橢圓形和 44 層石階。坐下來想像：你旁邊的羅馬人正在喊「再來一個！」" },
+        { "title": "一起測試音響", "text": "古羅馬沒有麥克風，全靠建築傳聲。派一個人站在場中央說話，其他人坐在高處聽聽看。" }
+      ],
+      "info": [
+        { "label": "開放時間", "text": "週二至週日 9:00–19:00，週一休館" },
+        { "label": "票價", "text": "全票 12 歐元，優待票 9 歐元；請準備護照查驗" }
+      ],
+      "links": [{ "label": "官網", "url": "https://museiverona.com/" }],
+      "tip": "石階又高又陡，長輩可以留在一樓平地，或到對面布拉廣場的 Emanuel Café 喝咖啡，坐在戶外就看得到競技場。"
+    },
+    {
+      "id": "castelvecchio", "name": "老城堡橋", "localName": "Ponte di Castelvecchio",
+      "lat": 45.44028, "lng": 10.98722, "radius": 90, "mapQuery": "Ponte di Castelvecchio, Verona",
+      "image": "images/verona/castelvecchio.jpg",
+      "headline": "怕被自己人造反，領主蓋了一座逃生橋",
+      "why": ["14 世紀的領主坎格蘭德二世很不得人心。他蓋了這座城堡，後面再接一座有城牆的橋，城裡一旦造反，就能從這裡一路逃向北方。", "橋蓋得非常厲害，最大的橋拱跨度將近 49 公尺，是當時世界第一。結果他沒被市民推翻，反而是被自己的弟弟殺了。"],
+      "highlights": [
+        { "title": "像燕尾的城垛", "image": "images/verona/spot-merlon.jpg", "text": "牆頂的 M 字形城垛是中世紀的「政黨標誌」，表示這個家族支持神聖羅馬帝國皇帝，而不是教宗。" },
+        { "title": "它也被炸過", "text": "1945 年德軍撤退時，這座橋和佩雅托橋一起被炸毀，戰後用原本的材料重建。" }
+      ],
+      "tip": "城垛有些缺口可以站上去拍河景，小朋友要有大人陪。"
+    }
+  ],
+  "dishes": [
+    {
+      "name": "黃金麵包", "localName": "Pandoro",
+      "text": "維羅納是黃金麵包的故鄉。星星形狀、口感像綿密的奶油蛋糕，撒上糖粉就像下雪的山。",
+      "shops": [
+        { "name": "百草廣場周邊烘焙店", "address": "Piazza delle Erbe 一帶", "mapQuery": "pasticceria Piazza delle Erbe, Verona", "note": "它是聖誕節的應景點心，2 月不一定每家都有，看到就買。" }
+      ]
+    },
+    {
+      "name": "阿瑪羅內紅酒燉飯", "localName": "Risotto all'Amarone",
+      "text": "用附近山區的濃郁紅酒煮成深紫色的燉飯，是維羅納最有代表性的一道菜。酒精大多煮掉了，但小朋友還是點別的比較好。",
+      "shops": [
+        { "name": "老城區餐館", "address": "百草廣場與領主廣場一帶", "mapQuery": "risotto all'Amarone, Piazza dei Signori, Verona", "note": "時間緊的話，改買外帶現煮義大利麵或切片披薩，邊走邊吃。" }
+      ]
+    },
+    {
+      "name": "競技場旁的咖啡時間", "localName": "Caffè in Piazza Bra",
+      "text": "坐在布拉廣場，用一杯咖啡的錢欣賞兩千年的建築。",
+      "shops": [
+        { "name": "Emanuel Café", "address": "Piazza Bra", "mapQuery": "Emanuel Cafè, Piazza Bra, Verona", "note": "「爸爸咖啡廳」。戶外座位正對競技場。" }
+      ]
+    }
+  ]
+}
