@@ -212,9 +212,14 @@ export function requestText(trip) {
 
 /* ---------- 語音 ---------- */
 
-// 台灣中文語音，自然的排前面：神經網路或增強版 > 其他線上語音 > 裝置內建的基本款。
+// 台灣中文語音，排序依序看：自然程度、男聲、線上版。
 const NATURAL_VOICE = /natural|neural|enhanced|premium|siri|增強|優質|高品質/i;
-const voiceScore = (v) => (NATURAL_VOICE.test(`${v.name} ${v.voiceURI}`) ? 2 : 0) + (v.localService ? 0 : 1);
+// 瀏覽器不會提供性別，只能用已知的語音名稱判斷。
+const MALE_VOICE = /yunjhe|zhiwei|雲哲|志威|cmn-tw-x-(ctd|cte)/i;
+const FEMALE_VOICE = /hsiaochen|hsiaoyu|hanhan|yating|meijia|mei-jia|曉臻|曉雨|美佳|雅婷|cmn-tw-x-ctc|google 國語/i;
+const voiceId = (v) => `${v.name} ${v.voiceURI}`;
+const isNatural = (v) => NATURAL_VOICE.test(voiceId(v));
+const voiceScore = (v) => (isNatural(v) ? 4 : 0) + (MALE_VOICE.test(voiceId(v)) ? 2 : 0) + (v.localService ? 0 : 1);
 
 export function taiwanVoices(voices) {
   return voices.filter((v) => /^(zh|cmn)[-_](hant[-_])?tw/i.test(v.lang)).sort((a, b) => voiceScore(b) - voiceScore(a));
@@ -229,14 +234,24 @@ export function pickTaiwanVoice(voices, { chosen = '', localOnly = false } = {})
 // 「Microsoft HsiaoChen Online (Natural) - Chinese (Taiwan)」只留下好認的部分。
 export function voiceLabel(voice) {
   const name = voice.name.replace(/^(Microsoft|Google)\s+/i, '').replace(/\s+(Online|-|\().*$/i, '').trim();
-  const kind = voiceScore(voice) >= 2 ? '較自然' : '基本款';
+  const gender = MALE_VOICE.test(voiceId(voice)) ? '男聲，' : FEMALE_VOICE.test(voiceId(voice)) ? '女聲，' : '';
+  const kind = `${gender}${isNatural(voice) ? '較自然' : '基本款'}`;
   return { name: name || voice.name, kind: voice.localService ? `${kind}，可離線` : `${kind}，需要網路` };
 }
 
-// 依句子切成小段；書名號與引號不唸出來。
+// 每段最多唸這麼多字：太短會一句一頓，太長則有些瀏覽器唸到一半會中斷。
+const CHUNK_LENGTH = 70;
+
+// 把相鄰的句子接成一段，唸起來才連貫；書名號與引號不唸出來。
 export function speechChunks(text) {
   const clean = String(text).replace(/[「」『』《》〈〉]/g, '').replace(/[–—]/g, '到').replace(/\s+/g, ' ').trim();
-  return (clean.match(/[^。！？!?；]+[。！？!?；]*/g) || []).map((s) => s.trim()).filter(Boolean);
+  const sentences = (clean.match(/[^。！？!?；]+[。！？!?；]*/g) || []).map((s) => s.trim()).filter(Boolean);
+  return sentences.reduce((chunks, sentence) => {
+    const last = chunks[chunks.length - 1];
+    if (last && last.length + sentence.length <= CHUNK_LENGTH) chunks[chunks.length - 1] = last + sentence;
+    else chunks.push(sentence);
+    return chunks;
+  }, []);
 }
 
 export function placeSpeech(place) {

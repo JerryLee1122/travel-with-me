@@ -18,14 +18,15 @@ export function newId(prefix) {
   return `${prefix}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
 }
 
-const VOICE_KEY = 'twm-voice-v1';
+const VOICE_KEY = 'twm-voice-v2';
+const DEFAULT_RATE = 1.25;
 
 export function loadVoice() {
   try {
-    const { voice = '', rate = 1 } = JSON.parse(localStorage.getItem(VOICE_KEY)) || {};
+    const { voice = '', rate = DEFAULT_RATE } = JSON.parse(localStorage.getItem(VOICE_KEY)) || {};
     return { voice, rate };
   } catch {
-    return { voice: '', rate: 1 };
+    return { voice: '', rate: DEFAULT_RATE };
   }
 }
 

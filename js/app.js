@@ -87,7 +87,7 @@ function showPlayer({ status, title, message }) {
 }
 
 const VOICE_SAMPLE = '走到大衛像前面，先別急著拍照。你看他的右手，是不是大得有點奇怪？';
-const RATES = [[0.85, '慢一點'], [1, '正常'], [1.15, '快一點']];
+const RATES = [[1, '慢一點'], [1.25, '正常'], [1.5, '快一點'], [1.75, '更快']];
 
 async function showVoices() {
   const dialog = document.querySelector('#voices');
@@ -100,10 +100,10 @@ async function showVoices() {
     <fieldset><legend>聲音</legend>${voices.map((v) => { const l = voiceLabel(v); return option('voice', v.voiceURI, v === chosen, l.name, l.kind); }).join('')}</fieldset>
     <fieldset class="rates"><legend>速度</legend>${RATES.map(([r, name]) => option('rate', r, r === voiceSettings.rate, name)).join('')}</fieldset>`
     : '<p>這個瀏覽器沒有台灣中文語音。</p>'}
-    <h3>想要更自然的聲音</h3>
-    <p class="small">電腦：用 Edge 開啟，通常會多出名稱帶有 Natural 的線上語音。</p>
-    <p class="small">iPhone：在「設定」搜尋「語音」，到朗讀內容的聲音選單，下載中文（台灣）的增強版。</p>
-    <p class="small">Android：在「設定」搜尋「文字轉語音」，下載中文（台灣）的語音資料。</p>
+    <h3>想要男聲或更自然的聲音</h3>
+    <p class="small">電腦：用 Edge 開啟，可以選自然的台灣男聲 YunJhe。</p>
+    <p class="small">iPhone：在「設定」搜尋「語音」，到朗讀內容的聲音選單，下載中文（台灣）的增強版。iPhone 目前只開放台灣女聲給網頁使用。</p>
+    <p class="small">Android：在「設定」搜尋「文字轉語音」，下載中文（台灣）的語音資料。有沒有男聲要看手機。</p>
     <button class="button wide" data-action="voice-close">完成</button>`;
   if (!dialog.open) dialog.showModal();
 }
