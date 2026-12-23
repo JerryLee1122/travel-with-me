@@ -1,8 +1,8 @@
 // 程式與文字：網路優先，逾時或離線時用快取。圖片：快取優先，看過就能離線看。
-const SHELL_CACHE = 'twm-shell-v5';
+const SHELL_CACHE = 'twm-shell-v6';
 const IMAGE_CACHE = 'twm-images-v2'; // 與 js/app.js 相同
 const SHELL = [
-  './', 'css/style.css', 'js/app.js', 'js/admin.js', 'js/core.js', 'js/store.js', 'js/speech.js', 'js/viewer.js',
+  './', 'css/style.css', 'js/app.js', 'js/admin.js', 'js/core.js', 'js/gate.js', 'js/store.js', 'js/speech.js', 'js/viewer.js',
   'data/index.json', 'data/credits.json', 'manifest.webmanifest', 'icons/icon-192.png',
 ];
 const NETWORK_TIMEOUT_MS = 3000;

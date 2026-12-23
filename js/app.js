@@ -4,6 +4,7 @@ import {
   sortByDistance, voiceLabel, workSpeech,
 } from './core.js';
 import { createAdmin, needsAdmin } from './admin.js';
+import { createGate } from './gate.js';
 import { createSpeaker } from './speech.js';
 import { loadDays, loadLocal, loadVoice, newId, saveDays, saveLocal, saveVoice } from './store.js';
 import { createViewer } from './viewer.js';
@@ -15,6 +16,8 @@ const viewer = createViewer(document.querySelector('#viewer'));
 let voiceSettings = loadVoice();
 const speaker = createSpeaker(showPlayer, window.speechSynthesis, voiceSettings);
 
+const gate = createGate();
+let passGate = null;
 const admin = createAdmin();
 let afterLogin = '';
 let cities = [];
@@ -255,6 +258,14 @@ function loginView() {
       <button class="button wide">登入</button></form>`;
 }
 
+function gateView() {
+  return `<header class="masthead"><h1>旅遊跟我走</h1><p>請輸入密碼，就可以開始看。</p></header>
+    <form class="prose" data-form="gate">
+      ${field('password', '密碼', 'type="password" inputmode="numeric" required autocomplete="current-password"')}
+      <p class="error" role="alert"></p>
+      <button class="button wide">進入</button></form>`;
+}
+
 function newTripView() {
   return `${topbar('#/', '所有旅程')}
     <header class="plain-head"><h1>新增旅程</h1></header>
@@ -413,6 +424,7 @@ function foodView(city, place) {
 }
 
 function render() {
+  if (!gate.open) return;
   const route = parseRoute(location.hash);
   const place = findPlace(route.placeId);
   const trip = findTrip(route.tripId);
@@ -567,7 +579,20 @@ function submitLogin(data) {
   return '';
 }
 
-const forms = { login: submitLogin, trip: submitTrip, item: submitItem, import: submitImport };
+async function submitGate(data) {
+  if (!(await gate.enter(data.password))) return '密碼不對，請再試一次。';
+  view.innerHTML = '<p class="prose">載入中…</p>';
+  passGate();
+  return '';
+}
+
+// 輸入正確密碼後才會載入景點資料。
+function askPassword() {
+  view.innerHTML = gateView();
+  return new Promise((resolve) => { passGate = resolve; });
+}
+
+const forms = { gate: submitGate, login: submitLogin, trip: submitTrip, item: submitItem, import: submitImport };
 const ADMIN_ACTIONS = ['copy-request', 'import-confirm', 'delete-item', 'delete-trip'];
 
 async function copyRequest(trip) {
@@ -660,7 +685,7 @@ document.addEventListener('click', (e) => {
 view.addEventListener('submit', async (e) => {
   e.preventDefault();
   const form = e.target;
-  if (form.dataset.form !== 'login' && !admin.active) return;
+  if (!['gate', 'login'].includes(form.dataset.form) && !admin.active) return;
   const data = Object.fromEntries(new FormData(form));
   form.querySelector('.error').textContent = await forms[form.dataset.form](data, findTrip(form.dataset.trip));
 });
@@ -690,6 +715,8 @@ async function loadJson(path) {
   if (!response.ok) throw new Error(path);
   return response.json();
 }
+
+if (!gate.open) await askPassword();
 
 try {
   const index = await loadJson('index');
