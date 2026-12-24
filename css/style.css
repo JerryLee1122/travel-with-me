@@ -72,7 +72,6 @@ h3 { font-size: 1.2rem; }
 .gps { margin: 0 var(--edge); padding: 18px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
 .gps p { margin: 0 0 14px; }
 .gps .button { width: 100%; }
-.gps.here { border-color: var(--sea); }
 .section-title { padding: 36px var(--edge) 12px; }
 .cover { position: relative; display: block; color: #fff; text-decoration: none; }
 .cover img { height: 68vh; max-height: 560px; object-fit: cover; }
@@ -135,10 +134,8 @@ dd { margin: 0 0 12px; }
 /* 旅程 */
 .wide { width: 100%; }
 .section-gap, .prose .section-gap { margin-top: 28px; }
-.gps .near { margin: 14px 0 0; }
 .cover { margin-bottom: 6px; }
 .cover img { height: auto; aspect-ratio: 4 / 3; }
-.cover.trip img { aspect-ratio: 4 / 5; }
 .cover.plain { background: var(--sea); }
 .cover.plain .cover-text { position: static; display: block; padding-top: 28px; background: none; color: var(--on-sea); }
 .label { color: var(--soft); font-size: .92rem; }
@@ -202,3 +199,31 @@ input, textarea, select { width: 100%; min-height: 48px; padding: 10px 12px; bor
 .inline .zoomable { margin-bottom: 8px; }
 .inline figcaption { padding: 0 var(--edge); font-size: .92rem; line-height: 1.6; }
 .highlights .button { margin-top: 4px; }
+
+/* 景點卡片 */
+.cover-text em, .badge { display: inline-block; padding: 2px 12px; border-radius: 99px; font-style: normal; font-weight: 600; font-size: .92rem; }
+.cover-text em { margin-bottom: 8px; background: var(--spot); color: #fff; }
+.cover.nearest img { aspect-ratio: 4 / 5; }
+.switch { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 20px var(--edge); }
+.switch button { min-height: 48px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+.switch [aria-pressed="true"] { background: var(--sea); border-color: var(--sea); color: var(--on-sea); font-weight: 600; }
+.mini-list { display: grid; gap: 10px; padding: 0 var(--edge); }
+.mini-card { display: flex; align-items: center; gap: 14px; min-height: 96px; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); text-decoration: none; }
+.mini-card img { flex: none; width: 112px; height: 96px; object-fit: cover; }
+.mini-card span { padding: 8px 14px 8px 0; }
+.mini-card span:first-child { padding-left: 16px; }
+.mini-card strong { display: block; line-height: 1.4; }
+.mini-card small { color: var(--soft); font-size: .92rem; }
+
+/* 管理者後台 */
+.manage-list, .item-list { list-style: none; margin: 0; padding: 0; }
+.manage-card { margin-bottom: 14px; padding: 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+.prose .manage-card h2 { margin: 8px 0 0; }
+.manage-card .actions { margin: 0; }
+.prose .badge { margin: 0; border: 1px solid var(--soft); color: var(--soft); }
+.prose .badge.on { border-color: var(--sea); background: var(--sea); color: var(--on-sea); }
+.day-head { margin-top: 26px; font-size: 1.05rem; }
+.item-list a { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 48px; border-bottom: 1px solid var(--line); text-decoration: none; }
+.item-list small { flex: none; color: var(--soft); }
+.button.danger { border-color: var(--spot); color: var(--spot); }
+input[type="checkbox"] { flex: none; width: 20px; height: 20px; min-height: 0; }

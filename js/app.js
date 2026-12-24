@@ -1,62 +1,47 @@
 import {
-  dayLabel, directionsUrl, distanceMeters, escapeHtml as esc, findArrival, formatDistance, mergeTrips,
-  normalizeName, parseImport, parseRoute, pendingItems, photoUrl, placeImages, placeSpeech, requestText, searchUrl,
-  sortByDistance, voiceLabel, workSpeech,
+  directionsUrl, escapeHtml as esc, formatDistance, parseRoute, pendingItems, photoUrl, placeImages, placeSpeech,
+  searchUrl, voiceLabel, workSpeech,
 } from './core.js';
-import { createAdmin, needsAdmin } from './admin.js';
-import { createGate } from './gate.js';
+import { createAuth, ExpiredError, needsAdmin } from './auth.js';
+import { createBackoffice } from './backoffice.js';
 import { createSpeaker } from './speech.js';
-import { loadDays, loadLocal, loadVoice, newId, saveDays, saveLocal, saveVoice } from './store.js';
+import { loadDays, loadVoice, saveDays, saveVoice } from './store.js';
+import { createStore } from './trip-store.js';
+import { arrangeTrip, rankPlaces } from './trips.js';
+import { field, link, topbar } from './ui.js';
 import { createViewer } from './viewer.js';
 
 const IMAGE_CACHE = 'twm-images-v2';
-const NEARBY_M = 300;
 const view = document.querySelector('#view');
 const viewer = createViewer(document.querySelector('#viewer'));
 let voiceSettings = loadVoice();
 const speaker = createSpeaker(showPlayer, window.speechSynthesis, voiceSettings);
 
-const gate = createGate();
+const auth = createAuth();
+const store = createStore(auth);
 let passGate = null;
-const admin = createAdmin();
 let afterLogin = '';
 let cities = [];
 let places = [];
 let credits = {};
-let published = [];
-let local = loadLocal();
-let trips = [];
+let backoffice = null;
+const data = { trips: [], activeId: '' };
 
 let position = null;
 let watchId = null;
 let gpsMessage = '';
-let arrivedId = null;
-let currentTripId = null;
-let importPreview = null;
+let cardMode = 'near'; // 開啟定位後的排法：near 依距離，days 依行程
+let currentTripId = '';
 const chosenDays = new Map(loadDays());
 
 const findPlace = (id) => places.find((p) => p.id === id);
-const findTrip = (id) => trips.find((t) => t.id === id);
+const findTrip = (id) => {
+  const trip = data.trips.find((t) => t.id === id);
+  return trip && arrangeTrip(trip, places);
+};
 const findCity = (id) => cities.find((c) => c.id === id);
-const tripPlaces = (trip) => trip.days
-  .flatMap((d) => [...d.places, ...d.extra, ...d.items.map((i) => i.placeId)]).filter(Boolean).map(findPlace);
+const tripPlaces = (trip) => [...new Set(trip.days.flatMap((d) => d.items).map((i) => findPlace(i.placeId)).filter(Boolean))];
 const paragraphs = (list) => list.map((t) => `<p>${esc(t)}</p>`).join('');
-const link = (url, label, cls) =>
-  `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`;
-
-function rebuild() {
-  trips = mergeTrips(published, local, places);
-}
-
-function persist() {
-  try {
-    saveLocal(local);
-  } catch {
-    alert('手機的瀏覽器不讓我儲存資料，請確認不是無痕模式，或空間是否足夠。');
-  }
-  rebuild();
-}
-
 function credit(src) {
   const c = credits[src];
   if (!c) return '圖片：Wikimedia Commons（公有領域）';
@@ -66,10 +51,6 @@ function credit(src) {
 // 特寫如果來自另一張照片，也要一起標示。
 const creditSources = (work) => [work.image, ...work.details.map((d) => d.image).filter((src) => credits[src])]
   .map(credit).join('<br>');
-
-function topbar(href, label) {
-  return `<nav class="topbar"><a href="${href}">‹ ${esc(label)}</a></nav>`;
-}
 
 
 /* ---------- 語音朗讀 ---------- */
@@ -120,61 +101,16 @@ document.querySelector('#voices').addEventListener('change', (e) => {
 });
 document.querySelector('#voices').addEventListener('close', () => speaker.stop());
 
-/* ---------- 首頁：旅程清單 ---------- */
+/* ---------- 首頁：顯示中的行程與景點卡片 ---------- */
 
 function gpsPanel() {
-  const arrived = findPlace(arrivedId);
-  if (arrived) {
-    const near = sortByDistance(position, places)
-      .filter(({ place, distance }) => place.id !== arrivedId && distance <= NEARBY_M).slice(0, 3);
-    const links = near.map(({ place }) => `<a class="textlink" href="#/p/${place.id}">${esc(place.name)}</a>`);
-    return `<div class="gps here"><p><strong>你在${esc(arrived.name)}</strong></p>
-      <a class="button" href="#/p/${arrived.id}">開始導覽</a>
-      ${links.length ? `<p class="near">也在旁邊：${links.join('、')}</p>` : ''}</div>`;
-  }
-  if (watchId !== null) {
-    const text = position ? '附近還沒有收錄的景點，靠近時會自動打開介紹。' : '正在找你的位置…';
+  if (position || watchId !== null) {
+    const text = position ? '景點依距離排列，走動時會自動更新。' : '正在找你的位置…';
     return `<div class="gps"><p>${text}</p><button class="button quiet" data-action="gps-stop">停止定位</button></div>`;
   }
-  return `<div class="gps"><p>${esc(gpsMessage || '打開定位，走到景點就會自動出現介紹。')}</p>
+  return `<div class="gps"><p>${esc(gpsMessage || '打開定位，最近的景點卡片會自動排到最上面。')}</p>
     <button class="button" data-action="gps-start">開始定位</button></div>`;
 }
-
-function tripDates(trip) {
-  if (!trip.start) return trip.days.length ? `${trip.days.length} 天` : '日期未定';
-  const short = (iso) => iso.replaceAll('-', '/');
-  return trip.end && trip.end !== trip.start ? `${short(trip.start)} – ${short(trip.end)}` : short(trip.start);
-}
-
-function coverCard({ href, place, title, sub, kind = '' }) {
-  const image = place && place.image;
-  return `<a class="cover ${kind}${image ? '' : ' plain'}" href="${href}">
-    ${image ? `<img src="${esc(image)}" alt="" loading="lazy" style="object-position:${esc(place.coverPosition || '50% 50%')}">` : ''}
-    <span class="cover-text"><strong>${esc(title)}</strong><span>${sub}</span></span></a>`;
-}
-
-function homeView() {
-  return `<header class="masthead"><h1>旅遊跟我走</h1><p>走到哪，故事就說到哪</p></header>
-    <section id="gps" aria-live="polite">${gpsPanel()}</section>
-    <h2 class="section-title">我的旅程</h2>
-    ${trips.map((trip) => {
-    const list = tripPlaces(trip);
-    const pending = pendingItems(trip).length;
-    return coverCard({
-      href: `#/t/${trip.id}`,
-      place: findPlace(trip.cover) || list.find((p) => p.image),
-      title: trip.name,
-      sub: `${tripDates(trip)}<br>${list.length + pending} 個景點${pending ? `，${pending} 個待製作介紹` : ''}`,
-      kind: 'trip',
-    });
-  }).join('')}
-    ${admin.active ? '<p class="prose section-gap"><a class="button quiet wide" href="#/new">新增旅程</a></p>' : ''}
-    <p class="prose admin-entry">${admin.active
-    ? '管理者已登入。<button class="textlink" data-action="sign-out">登出</button>'
-    : '<a class="textlink" href="#/login">管理者登入</a>'}</p>`;
-}
-
-/* ---------- 旅程 ---------- */
 
 function today() {
   const d = new Date();
@@ -186,73 +122,90 @@ function currentDay(trip) {
     || trip.days.find((d) => d.date === today()) || trip.days[0];
 }
 
-function placeCard(place) {
-  const distance = position ? `，距離你 ${formatDistance(distanceMeters(position, place))}` : '';
-  const text = place.works.length ? `${place.works.length} 件必看作品` : esc(place.headline);
-  return coverCard({ href: `#/p/${place.id}`, place, title: place.name, sub: text + distance });
+const summary = (place) => (place.works.length ? `${place.works.length} 件必看作品` : esc(place.headline));
+
+function bigCard(place, note, badge = '') {
+  const { image } = place;
+  return `<a class="cover${image ? '' : ' plain'}${badge ? ' nearest' : ''}" href="#/p/${place.id}">
+    ${image ? `<img src="${esc(image)}" alt="" loading="lazy" style="object-position:${esc(place.coverPosition || '50% 50%')}">` : ''}
+    <span class="cover-text">${badge ? `<em>${badge}</em>` : ''}<strong>${esc(place.name)}</strong><span>${note}</span></span></a>`;
 }
 
-function itemCard(item) {
-  if (item.placeId) return placeCard(findPlace(item.placeId));
-  return `<div class="pending"><h3>${esc(item.name)}</h3>
-    <p class="label">${[item.city, item.note].filter(Boolean).map(esc).join('，') || '你新增的景點'}</p>
-    <p class="state">待製作介紹</p>
-    <p class="actions">${link(directionsUrl(`${item.name} ${item.city || ''}`.trim()), '導航', 'button')}
-      ${admin.active ? `<button class="button quiet" data-action="delete-item" data-id="${esc(item.id)}">刪除</button>` : ''}</p></div>`;
+const smallCard = (place, distance) => `<a class="mini-card" href="#/p/${place.id}">
+    ${place.image ? `<img src="${esc(place.image)}" alt="" loading="lazy" style="object-position:${esc(place.coverPosition || '50% 50%')}">` : ''}
+    <span><strong>${esc(place.name)}</strong><small>${formatDistance(distance)}</small></span></a>`;
+
+const pendingCard = (item) => `<div class="pending"><h3>${esc(item.name)}</h3>
+    <p class="label">${[item.city, item.note].filter(Boolean).map(esc).join('，') || '行程裡的景點'}</p>
+    <p class="state">介紹準備中</p>
+    <p class="actions">${link(directionsUrl(`${item.name} ${item.city || ''}`.trim()), '導航', 'button')}</p></div>`;
+
+const itemCard = (item) => {
+  const place = findPlace(item.placeId);
+  return place ? bigCard(place, summary(place)) : pendingCard(item);
+};
+
+// 開啟定位後：最近的一張放大放最上面，其他由近到遠。
+function nearView(trip) {
+  const [first, ...rest] = rankPlaces(position, tripPlaces(trip));
+  const pending = pendingItems(trip);
+  return `${first ? bigCard(first.place, `距離你 ${formatDistance(first.distance)}<br>${summary(first.place)}`, first.arrived ? '你到了' : '離你最近') : ''}
+    ${rest.length ? `<h2 class="section-title">接下來由近到遠</h2><div class="mini-list">${rest.map((r) => smallCard(r.place, r.distance)).join('')}</div>` : ''}
+    ${pending.length ? `<h2 class="section-title">還沒有介紹的景點</h2>${pending.map(pendingCard).join('')}` : ''}`;
 }
 
-function dayView(trip, day) {
-  const placeIds = [...day.places, ...day.extra, ...day.items.map((i) => i.placeId).filter(Boolean)];
-  const dayCities = cities.filter((c) => placeIds.some((id) => findPlace(id).cityId === c.id));
-  return `<nav class="days" aria-label="選擇日期">${trip.days.map((d) => `
-      <button data-action="day" data-date="${esc(d.date)}"${d === day ? ' aria-current="true"' : ''}>
-        <strong>${esc(d.label)}</strong>${d.weekday ? `<span>週${esc(d.weekday)}</span>` : ''}</button>`).join('')}</nav>
-    <h2 class="section-title">${esc(day.title || `${day.label} 的景點`)}</h2>
-    ${day.note ? `<p class="note day-note">${esc(day.note)}</p>` : ''}
-    ${day.places.map((id) => placeCard(findPlace(id))).join('')}
-    ${day.items.map(itemCard).join('')}
-    ${day.extra.length ? `<h2 class="section-title">備選與順路</h2>
-      ${day.extra.map((id) => placeCard(findPlace(id))).join('')}` : ''}
-    ${dayCities.map((c) => `<a class="next" href="#/c/${c.id}">
-      <span>肚子餓了嗎</span><strong>${esc(c.name)}吃什麼</strong></a>`).join('')}`;
-}
-
-function manageView(trip, pending) {
-  return `<section class="prose"><h2>管理這趟旅程</h2>
-      ${pending ? `<div class="note"><p><strong>${pending} 個景點等著製作介紹。</strong>複製清單後貼給 Claude，請它查資料、寫故事、配圖。</p>
-        <button class="button" data-action="copy-request" data-trip="${esc(trip.id)}">複製製作清單</button>
-        <textarea id="request" readonly hidden rows="8" aria-label="製作清單"></textarea>
-        <p class="small" id="copy-status" role="status"></p></div>` : ''}
-      <p class="actions section-gap"><a class="button quiet" href="#/t/${esc(trip.id)}/add">新增景點</a>
-        <a class="button quiet" href="#/t/${esc(trip.id)}/import">匯入景點</a>
-        ${trip.own ? `<button class="button quiet" data-action="delete-trip" data-trip="${esc(trip.id)}">刪除旅程</button>` : ''}</p>
-      <p class="small">自己新增的內容只存在這支手機裡，清除瀏覽器資料就會消失。</p></section>`;
-}
-
-function tripView(trip) {
+function dayView(trip) {
   const day = currentDay(trip);
-  const pending = pendingItems(trip).length;
-  const first = day && findPlace(day.places[0]);
-  return `${topbar('#/', '所有旅程')}
-    <header class="plain-head"><h1>${esc(trip.name)}</h1><p class="label">${tripDates(trip)}</p></header>
-    <section id="gps" aria-live="polite">${gpsPanel()}</section>
-    ${day ? dayView(trip, day) : '<p class="prose section-gap">還沒有景點。</p>'}
-    ${admin.active ? manageView(trip, pending) : ''}
-    ${first ? `<section class="prose"><h2>離線使用</h2><p>現場訊號可能不穩，可以先用 Wi-Fi 把圖片存進手機。</p>
+  const main = day.items.filter((i) => !i.extra);
+  const extra = day.items.filter((i) => i.extra);
+  const dayPlaces = day.items.map((i) => findPlace(i.placeId)).filter(Boolean);
+  const dayCities = cities.filter((c) => dayPlaces.some((p) => p.cityId === c.id));
+  return `<nav class="days" aria-label="選擇日期">${trip.days.map((d) => `
+      <button data-action="day" data-trip="${esc(trip.id)}" data-date="${esc(d.date)}"${d === day ? ' aria-current="true"' : ''}>
+        <strong>${esc(d.label)}</strong>${d.weekday ? `<span>週${esc(d.weekday)}</span>` : ''}</button>`).join('')}</nav>
+    <h2 class="section-title">${esc(day.title || (day.date ? `${day.label} 的景點` : '還沒排日期'))}</h2>
+    ${day.note ? `<p class="note day-note">${esc(day.note)}</p>` : ''}
+    ${main.map(itemCard).join('')}
+    ${extra.length ? `<h2 class="section-title">備選與順路</h2>${extra.map(itemCard).join('')}` : ''}
+    ${dayCities.map((c) => `<a class="next" href="#/c/${c.id}">
+      <span>肚子餓了嗎</span><strong>${esc(c.name)}吃什麼</strong></a>`).join('')}
+    ${dayPlaces.length ? `<section class="prose"><h2>離線使用</h2><p>現場訊號可能不穩，可以先用 Wi-Fi 把圖片存進手機。</p>
       <button class="button quiet" data-action="download-day" data-trip="${esc(trip.id)}">下載這天的圖片</button>
-      <p class="small" id="download-status" role="status"></p></section>` : ''}
-    ${first ? `<p class="sample">人不在現場，也能看看抵達時的效果。
-      <button class="textlink" data-action="simulate" data-place="${first.id}">模擬走到${esc(first.name)}</button></p>` : ''}`;
+      <p class="small" id="download-status" role="status"></p></section>
+      <p class="sample">人不在現場，也能看看抵達時的效果。
+      <button class="textlink" data-action="simulate" data-place="${dayPlaces[0].id}">模擬走到${esc(dayPlaces[0].name)}</button></p>` : ''}`;
 }
 
-const field = (name, label, attrs = '') =>
-  `<label class="field"><span>${label}</span><input name="${name}" ${attrs}></label>`;
+function cardsView(trip) {
+  if (!trip.items.length) return '<p class="prose section-gap">這個行程還沒有景點。</p>';
+  if (!position) return dayView(trip);
+  const tab = (mode, label) => `<button data-action="mode" data-mode="${mode}" aria-pressed="${mode === cardMode}">${label}</button>`;
+  return `<div class="switch">${tab('near', '離我最近')}${tab('days', '依行程')}</div>
+    ${cardMode === 'near' ? nearView(trip) : dayView(trip)}`;
+}
+
+function tripView(trip, preview) {
+  return `${preview ? `${topbar(`#/admin/t/${esc(trip.id)}`, '回到管理')}
+      <p class="note day-note">預覽畫面。${trip.id === data.activeId ? '使用者看到的就是這個行程。' : '這個行程還沒開放，使用者看不到。'}</p>` : ''}
+    <header class="masthead"><h1>${esc(trip.name)}</h1><p>旅遊跟我走，走到哪，故事就說到哪</p></header>
+    <section id="gps" aria-live="polite">${gpsPanel()}</section>
+    <section id="cards">${cardsView(trip)}</section>`;
+}
+
+const adminEntry = () => `<p class="prose admin-entry">${auth.isAdmin
+  ? '<a class="textlink" href="#/admin">進入行程管理</a>' : '<a class="textlink" href="#/login">管理者登入</a>'}</p>`;
+
+function homeView() {
+  const trip = findTrip(data.activeId);
+  return `${trip ? tripView(trip, false) : `<header class="masthead"><h1>旅遊跟我走</h1><p>走到哪，故事就說到哪</p></header>
+    <p class="gps">目前沒有開放的行程</p>`}${adminEntry()}`;
+}
 
 function loginView() {
-  return `${topbar('#/', '所有旅程')}
-    <header class="plain-head"><h1>管理者登入</h1><p class="label">登入後可以新增旅程、新增與匯入景點。</p></header>
+  return `${topbar('#/', '首頁')}
+    <header class="plain-head"><h1>管理者登入</h1><p class="label">登入後可以管理行程，並決定使用者看到哪一個。</p></header>
     <form class="prose" data-form="login">
-      ${field('user', '帳號', 'required autocomplete="username" autocapitalize="none" spellcheck="false"')}
+      <input name="user" value="admin" autocomplete="username" hidden>
       ${field('password', '密碼', 'type="password" required autocomplete="current-password"')}
       <p class="error" role="alert"></p>
       <button class="button wide">登入</button></form>`;
@@ -266,65 +219,13 @@ function gateView() {
       <button class="button wide">進入</button></form>`;
 }
 
-function newTripView() {
-  return `${topbar('#/', '所有旅程')}
-    <header class="plain-head"><h1>新增旅程</h1></header>
-    <form class="prose" data-form="trip">
-      ${field('name', '旅程名稱', 'required maxlength="40" placeholder="例如：2028 京都"')}
-      ${field('start', '出發日', 'type="date"')}${field('end', '回程日', 'type="date"')}
-      <p class="error" role="alert"></p>
-      <button class="button wide">建立旅程</button></form>`;
-}
-
-// 內建旅程只有「第幾天」，自己建立的旅程才用日期。
-function dayField(trip) {
-  if (trip.own) {
-    const range = `${trip.start ? ` min="${trip.start}"` : ''}${trip.end ? ` max="${trip.end}"` : ''}`;
-    return field('day', '日期', `type="date"${range}`);
-  }
-  return `<label class="field"><span>哪一天</span><select name="day"><option value="">還沒決定</option>
-    ${trip.days.filter((d) => d.date).map((d) => `<option value="${esc(d.date)}">${esc(d.label)}，${esc(d.title || '')}</option>`).join('')}</select></label>`;
-}
-
-function addView(trip) {
-  return `${topbar(`#/t/${trip.id}`, trip.name)}
-    <header class="plain-head"><h1>新增景點</h1></header>
-    <form class="prose" data-form="item" data-trip="${esc(trip.id)}">
-      ${field('name', '景點名稱', 'required maxlength="80" placeholder="中文或當地名稱都可以"')}
-      ${field('city', '城市', 'maxlength="40"')}
-      ${dayField(trip)}
-      ${field('note', '想知道什麼', 'maxlength="200" placeholder="例如：有小孩同行，想聽故事"')}
-      <p class="error" role="alert"></p>
-      <button class="button wide">加入旅程</button></form>`;
-}
-
-function importView(trip) {
-  const items = importPreview && importPreview.tripId === trip.id ? importPreview.items : null;
-  const head = `${topbar(`#/t/${trip.id}`, trip.name)}<header class="plain-head"><h1>匯入景點</h1></header>`;
-  if (items) {
-    const detail = (i) => [i.day && dayLabel(i.day).label, i.city, i.note].filter(Boolean).map(esc).join('，') || '未排日期';
-    return `${head}<section class="prose"><p><strong>找到 ${items.length} 個新景點，確認後才會加入。</strong></p>
-      <ol class="preview">${items.map((i) => `<li><strong>${esc(i.name)}</strong><span class="label">${detail(i)}</span></li>`).join('')}</ol>
-      <p class="actions"><button class="button" data-action="import-confirm" data-trip="${esc(trip.id)}">全部加入</button>
-      <button class="button quiet" data-action="import-cancel">重新貼上</button></p></section>`;
-  }
-  return `${head}<form class="prose" data-form="import" data-trip="${esc(trip.id)}">
-      <p>一行一個景點。從 Excel 複製表格貼上也可以，欄位順序是「日期、景點、城市、備註」。</p>
-      <label class="field"><span>貼上景點</span>
-        <textarea name="text" rows="9" placeholder="2/6&#10;圓形競技場，維羅納&#10;朱麗葉故居，維羅納"></textarea></label>
-      <label class="field"><span>或選擇 CSV、文字檔</span>
-        <input name="file" type="file" accept=".csv,.txt,text/csv,text/plain"></label>
-      <p class="error" role="alert"></p>
-      <button class="button wide">看看找到哪些景點</button>
-      <p class="small section-gap">行程表格式比較複雜時，直接把 Excel 檔交給 Claude 整理會更準。</p></form>`;
-}
-
 /* ---------- 景點 ---------- */
 
-// 返回剛才看的旅程；直接打開網址時，找第一個包含這個景點的旅程。
-function tripBar(place) {
-  const trip = findTrip(currentTripId) || trips.find((t) => tripPlaces(t).includes(place));
-  return trip ? topbar(`#/t/${trip.id}`, trip.name) : topbar('#/', '所有旅程');
+// 返回剛才看的行程；管理者預覽時回到預覽畫面。
+function tripBar() {
+  const trip = findTrip(currentTripId || data.activeId);
+  if (!trip) return topbar('#/', '首頁');
+  return topbar(trip.id === data.activeId ? '#/' : `#/t/${esc(trip.id)}`, trip.name);
 }
 
 function tabs(place, active) {
@@ -354,7 +255,7 @@ function whyView({ why, figure }) {
 
 function placeView(place) {
   const { highlights = [], info = [], links = [], works } = place;
-  return `${tripBar(place)}
+  return `${tripBar()}
     <header class="${place.image ? 'hero' : 'plain-head'}">
       ${place.image ? `<img src="${esc(place.image)}" alt="" style="object-position:${esc(place.coverPosition || '50% 50%')}">` : ''}
       <div><h1>${esc(place.name)}</h1><p lang="it">${esc(place.localName)}</p></div></header>
@@ -410,7 +311,7 @@ function workView(place, work) {
 }
 
 function foodView(city, place) {
-  return `${place ? tripBar(place) : topbar(findTrip(currentTripId) ? `#/t/${currentTripId}` : '#/', '回到行程')}
+  return `${tripBar()}
     <header class="plain-head"><h1>${esc(city.name)}吃什麼</h1></header>
     ${place ? tabs(place, 'food') : ''}
     ${city.dishes.map((dish) => `<section class="dish prose">
@@ -424,64 +325,82 @@ function foodView(city, place) {
 }
 
 function render() {
-  if (!gate.open) return;
+  if (!backoffice || !auth.role) return;
   const route = parseRoute(location.hash);
-  const place = findPlace(route.placeId);
-  const trip = findTrip(route.tripId);
-  const city = findCity(route.cityId);
+  // 使用者只看得到顯示中行程裡的景點；管理者可以看全部。
+  const open = findTrip(data.activeId);
+  const visible = auth.isAdmin ? places : open ? tripPlaces(open) : [];
+  const place = visible.find((p) => p.id === route.placeId);
+  const city = visible.some((p) => p.cityId === route.cityId) && findCity(route.cityId);
   const work = place && place.works.find((w) => w.id === route.workId);
-  if (trip) currentTripId = trip.id;
+  const locked = needsAdmin(route.view) && !auth.isAdmin;
+  const preview = !locked && route.view === 'preview' && findTrip(route.tripId);
+  if (route.view === 'home') currentTripId = data.activeId;
+  if (preview) currentTripId = preview.id;
   let title = '旅遊跟我走';
   const show = (html, name) => {
     view.innerHTML = html;
     if (name) title = `${name}｜${title}`;
   };
-  const locked = needsAdmin(route.view) && !admin.active;
   if (locked) afterLogin = location.hash;
   if (locked || route.view === 'login') show(loginView(), '管理者登入');
-  else if (route.view === 'new') show(newTripView(), '新增旅程');
-  else if (trip && route.view === 'add') show(addView(trip), '新增景點');
-  else if (trip && route.view === 'import') show(importView(trip), '匯入景點');
-  else if (trip) show(tripView(trip), trip.name);
+  else if (route.view === 'admin') {
+    const page = backoffice.view(route);
+    show(page.html, page.title);
+  } else if (preview) show(tripView(preview, true), preview.name);
   else if (city) show(foodView(city), `${city.name}吃什麼`);
   else if (work) show(workView(place, work), work.title);
   else if (place && route.view === 'food') show(foodView(findCity(place.cityId), place), '附近美食');
   else if (place) show(placeView(place), place.name);
   else show(homeView());
   document.title = title;
+  showChosenDay();
+}
+
+function showChosenDay() {
   const chip = view.querySelector('.days [aria-current]');
   if (chip) chip.parentElement.scrollLeft = chip.offsetLeft - 20;
 }
 
 /* ---------- 定位 ---------- */
 
-function refreshGps() {
-  const panel = document.querySelector('#gps');
-  if (panel) panel.innerHTML = gpsPanel();
+const shown = new WeakMap();
+const replace = (box, html) => {
+  // 內容沒變就不重畫，避免走動時圖片閃爍。
+  if (box && shown.get(box) !== html) {
+    box.innerHTML = html;
+    shown.set(box, html);
+  }
+};
+
+function refreshCards() {
+  const { view: name, tripId } = parseRoute(location.hash);
+  const trip = findTrip(name === 'preview' ? tripId : data.activeId);
+  replace(document.querySelector('#gps'), gpsPanel());
+  const cards = document.querySelector('#cards');
+  if (cards && trip) replace(cards, cardsView(trip));
+  showChosenDay();
 }
 
+// 只更新卡片順序，不會把正在看的介紹換掉。
 function onPosition(next) {
+  if (!position) cardMode = 'near';
   position = next;
-  const arrived = findArrival(position, places);
-  const isNewArrival = arrived && arrived.id !== arrivedId;
-  arrivedId = arrived ? arrived.id : null;
-  // 只在首頁和旅程頁自動跳轉，正在看介紹或填資料時不打斷。
-  if (isNewArrival && ['home', 'trip'].includes(parseRoute(location.hash).view)) location.hash = `#/p/${arrived.id}`;
-  else refreshGps();
+  refreshCards();
 }
 
 function stopGps(message = '') {
   if (watchId !== null) navigator.geolocation.clearWatch(watchId);
   watchId = null;
-  arrivedId = null;
+  position = null;
   gpsMessage = message;
-  refreshGps();
+  refreshCards();
 }
 
 function startGps() {
   if (!('geolocation' in navigator) || !window.isSecureContext) {
     gpsMessage = '這個瀏覽器目前不能定位，請直接從下面選景點。';
-    refreshGps();
+    refreshCards();
     return;
   }
   watchId = navigator.geolocation.watchPosition(
@@ -494,7 +413,7 @@ function startGps() {
     },
     { enableHighAccuracy: true, maximumAge: 10000, timeout: 30000 }
   );
-  refreshGps();
+  refreshCards();
 }
 
 /* ---------- 離線下載 ---------- */
@@ -521,66 +440,26 @@ async function downloadImages(images, button) {
   button.disabled = false;
 }
 
-/* ---------- 新增、匯入、刪除 ---------- */
+/* ---------- 登入 ---------- */
 
-function newItems(trip, items) {
-  const known = new Set([
-    ...tripPlaces(trip).flatMap((p) => [p.name, ...p.localName.split(' / ')]),
-    ...local.items.filter((i) => i.tripId === trip.id).map((i) => i.name),
-  ].map(normalizeName));
-  return items.filter((i) => !known.has(normalizeName(i.name)));
-}
-
-function addItems(trip, items) {
-  local.items.push(...items.map((i) => ({ ...i, id: newId('i'), tripId: trip.id })));
-  persist();
-  chosenDays.set(trip.id, items[0].day);
-  location.hash = `#/t/${trip.id}`;
-}
-
-function submitTrip(data) {
-  const name = data.name.trim();
-  if (!name) return '請先幫旅程取個名字。';
-  if (data.end && !data.start) return '請先填出發日。';
-  if (data.end && data.end < data.start) return '回程日不能早於出發日。';
-  const trip = { id: newId('t'), name, start: data.start, end: data.end };
-  local.trips.push(trip);
-  persist();
-  location.hash = `#/t/${trip.id}`;
-  return '';
-}
-
-function submitItem(data, trip) {
-  const item = { name: data.name.trim(), city: data.city.trim(), day: data.day, note: data.note.trim() };
-  if (!item.name) return '請填景點名稱。';
-  if (!newItems(trip, [item]).length) return '這個景點已經在旅程裡了。';
-  addItems(trip, [item]);
-  return '';
-}
-
-async function submitImport(data, trip) {
-  const text = data.file && data.file.size ? await data.file.text() : data.text;
-  const found = parseImport(text, Number((trip.start || today()).slice(0, 4)));
-  if (!found.length) return '沒有找到景點，請確認每行寫一個景點名稱。';
-  const items = newItems(trip, found);
-  if (!items.length) return '這些景點都已經在旅程裡了。';
-  importPreview = { tripId: trip.id, items };
-  render();
-  window.scrollTo(0, 0);
-  return '';
-}
-
-function submitLogin(data) {
-  if (!admin.signIn(data.user, data.password)) return '帳號或密碼不對，請再試一次。';
-  const target = afterLogin || '#/';
+async function submitLogin(input) {
+  const problem = await auth.signIn('admin', input.password);
+  if (problem) return problem;
+  try { await loadTrips(); } catch {
+    auth.signOut('admin');
+    return '讀取行程失敗，請確認網路後再試一次。';
+  }
+  const target = afterLogin || '#/admin';
   afterLogin = '';
   if (location.hash === target) render();
   else location.hash = target;
   return '';
 }
 
-async function submitGate(data) {
-  if (!(await gate.enter(data.password))) return '密碼不對，請再試一次。';
+async function submitGate(input) {
+  // 全形數字與前後空白也接受。
+  const problem = await auth.signIn('viewer', input.password.normalize('NFKC').trim());
+  if (problem) return problem;
   view.innerHTML = '<p class="prose">載入中…</p>';
   passGate();
   return '';
@@ -592,22 +471,24 @@ function askPassword() {
   return new Promise((resolve) => { passGate = resolve; });
 }
 
-const forms = { gate: submitGate, login: submitLogin, trip: submitTrip, item: submitItem, import: submitImport };
-const ADMIN_ACTIONS = ['copy-request', 'import-confirm', 'delete-item', 'delete-trip'];
-
-async function copyRequest(trip) {
-  const box = document.querySelector('#request');
-  const status = document.querySelector('#copy-status');
-  box.value = requestText(trip);
-  try {
-    await navigator.clipboard.writeText(box.value);
-    status.textContent = '已複製，可以貼給 Claude 了。';
-  } catch {
-    box.hidden = false;
-    box.select();
-    status.textContent = '這個瀏覽器不能自動複製，請長按上面的文字複製。';
+// 登入失效（例如換過密碼）就重新要求輸入；回傳過程中有沒有要求輸入密碼。
+async function loadTrips() {
+  let asked = false;
+  for (;;) {
+    if (!auth.role) {
+      asked = true;
+      await askPassword();
+    }
+    try {
+      Object.assign(data, await store.load());
+      return asked;
+    } catch (error) {
+      if (!(error instanceof ExpiredError)) throw error;
+    }
   }
 }
+
+const forms = { gate: submitGate, login: submitLogin };
 
 /* ---------- 事件 ---------- */
 
@@ -616,13 +497,17 @@ const actions = {
   'gps-stop': () => stopGps(),
   simulate({ place }) {
     const { lat, lng } = findPlace(place);
-    arrivedId = null;
     onPosition({ lat, lng, accuracy: 10 });
+    window.scrollTo(0, 0);
   },
-  day({ date }) {
-    chosenDays.set(currentTripId, date);
+  mode({ mode }) {
+    cardMode = mode;
+    refreshCards();
+  },
+  day({ trip, date }) {
+    chosenDays.set(trip, date);
     saveDays(chosenDays);
-    render();
+    refreshCards();
     view.querySelector('.days').scrollIntoView();
   },
   zoom: ({ src, text }) => viewer.open(src, text),
@@ -631,9 +516,12 @@ const actions = {
     const piece = item.works.find((w) => w.id === work);
     speaker.start(piece ? piece.title : item.name, piece ? workSpeech(piece) : placeSpeech(item));
   },
-  'sign-out'() {
-    admin.signOut();
-    render();
+  async 'sign-out'() {
+    store.forget();
+    auth.signOut('admin');
+    backoffice.leave();
+    try { await loadTrips(); } catch { Object.assign(data, { trips: [], activeId: '' }); }
+    location.hash = '#/';
   },
   'voice-open': () => { speaker.stop(); showVoices(); },
   'voice-close': () => document.querySelector('#voices').close(),
@@ -648,47 +536,30 @@ const actions = {
   download: ({ place }, button) => downloadImages(placeImages(findPlace(place)), button),
   'download-day'({ trip }, button) {
     const day = currentDay(findTrip(trip));
-    const images = [...day.places, ...day.extra].map(findPlace).flatMap(placeImages);
+    const images = day.items.map((i) => findPlace(i.placeId)).filter(Boolean).flatMap(placeImages);
     downloadImages([...new Set(images)], button);
-  },
-  'copy-request': ({ trip }) => copyRequest(findTrip(trip)),
-  'import-confirm'({ trip }) {
-    const { items } = importPreview;
-    importPreview = null;
-    addItems(findTrip(trip), items);
-  },
-  'import-cancel'() {
-    importPreview = null;
-    render();
-  },
-  'delete-item'({ id }) {
-    const item = local.items.find((i) => i.id === id);
-    if (!confirm(`要從旅程移除「${item.name}」嗎？`)) return;
-    local.items = local.items.filter((i) => i.id !== id);
-    persist();
-    render();
-  },
-  'delete-trip'({ trip }) {
-    if (!confirm(`要刪除「${findTrip(trip).name}」和裡面自己新增的景點嗎？刪除後無法復原。`)) return;
-    local = { trips: local.trips.filter((t) => t.id !== trip), items: local.items.filter((i) => i.tripId !== trip) };
-    persist();
-    location.hash = '#/';
   },
 };
 
 document.addEventListener('click', (e) => {
   const button = e.target.closest('[data-action]');
-  if (!button || (ADMIN_ACTIONS.includes(button.dataset.action) && !admin.active)) return;
-  actions[button.dataset.action](button.dataset, button);
+  if (!button) return;
+  const run = actions[button.dataset.action] || (auth.isAdmin && backoffice.actions[button.dataset.action]);
+  if (run) run(button.dataset, button);
 });
 
 view.addEventListener('submit', async (e) => {
   e.preventDefault();
   const form = e.target;
-  if (!['gate', 'login'].includes(form.dataset.form) && !admin.active) return;
-  const data = Object.fromEntries(new FormData(form));
-  form.querySelector('.error').textContent = await forms[form.dataset.form](data, findTrip(form.dataset.trip));
+  const submit = forms[form.dataset.form] || (auth.isAdmin && backoffice.forms[form.dataset.form]);
+  if (!submit) return;
+  const button = form.querySelector('button:not([type])');
+  button.disabled = true;
+  form.querySelector('.error').textContent = await submit(Object.fromEntries(new FormData(form)), form.dataset);
+  button.disabled = false;
 });
+
+view.addEventListener('change', (e) => { if (auth.isAdmin) backoffice.change(e); });
 
 // 記住每一頁捲到哪裡，返回時回到原位；前往新頁面則從頂端開始。
 const scrollPositions = new Map();
@@ -702,7 +573,7 @@ document.addEventListener('click', (e) => {
 window.addEventListener('hashchange', () => {
   currentHash = location.hash;
   speaker.stop();
-  importPreview = null;
+  if (backoffice) backoffice.leave();
   const top = scrollPositions.get(currentHash) || 0;
   render();
   window.scrollTo(0, top);
@@ -716,26 +587,33 @@ async function loadJson(path) {
   return response.json();
 }
 
-if (!gate.open) await askPassword();
-
 try {
+  await loadTrips();
   const index = await loadJson('index');
   const loadAll = (folder) => Promise.all(index[folder].map((id) => loadJson(`${folder}/${id}`)));
-  const [tripList, guideList, workList, creditMap] = await Promise.all([
-    loadAll('trips'), loadAll('guides'), loadAll('works'), loadJson('credits'),
+  const [guideList, workList, creditMap] = await Promise.all([
+    loadAll('guides'), loadAll('works'), loadJson('credits'),
   ]);
   const works = new Map(index.works.map((id, i) => [id, workList[i].works]));
-  published = tripList;
   cities = guideList;
   credits = creditMap;
   places = guideList.flatMap((city) => city.places.map((place) => ({
     checked: city.checked, ...place, cityId: city.id, works: works.get(place.id) || [],
   })));
-  rebuild();
+  backoffice = createBackoffice({ store, data, places, render });
   render();
 } catch (error) {
   console.error(error);
   view.innerHTML = '<p class="prose">景點資料載入失敗，請確認網路後重新整理。</p>';
 }
+
+// 回到這個網頁時更新行程，管理者切換「顯示中」後，大家重新打開就會看到。
+document.addEventListener('visibilitychange', async () => {
+  if (document.hidden || !backoffice || auth.isAdmin) return;
+  const before = JSON.stringify(data);
+  let asked;
+  try { asked = await loadTrips(); } catch { return; }
+  if (asked || JSON.stringify(data) !== before) render();
+});
 
 if ('serviceWorker' in navigator && window.isSecureContext) navigator.serviceWorker.register('sw.js');

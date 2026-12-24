@@ -1,19 +1,4 @@
-// 使用者自己新增的旅程與景點，只存在這支手機的瀏覽器裡。
-const KEY = 'twm-local-v1';
-
-export function loadLocal() {
-  try {
-    const data = JSON.parse(localStorage.getItem(KEY)) || {};
-    return { trips: data.trips || [], items: data.items || [] };
-  } catch {
-    return { trips: [], items: [] };
-  }
-}
-
-export function saveLocal(data) {
-  localStorage.setItem(KEY, JSON.stringify(data));
-}
-
+// 編號，以及只存在這支手機裡的個人設定。
 export function newId(prefix) {
   return `${prefix}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
 }

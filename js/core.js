@@ -53,11 +53,12 @@ export function escapeHtml(value) {
 }
 
 export function parseRoute(hash) {
-  const [kind, id, section, workId] = hash.replace(/^#\/?/, '').split('/');
-  if (kind === 'new') return { view: 'new' };
+  const [kind, id, section, workId, itemId] = hash.replace(/^#\/?/, '').split('/');
   if (kind === 'login') return { view: 'login' };
-  if (kind === 't' && id) {
-    return { view: section === 'add' || section === 'import' ? section : 'trip', tripId: id };
+  if (kind === 't' && id) return { view: 'preview', tripId: id };
+  if (kind === 'admin') {
+    if (id !== 't') return { view: 'admin', page: ['new', 'import'].includes(id) ? id : 'list' };
+    return { view: 'admin', page: { edit: 'edit', add: 'add', import: 'import', i: 'item' }[workId] || 'trip', tripId: section, itemId };
   }
   if (kind === 'c' && id) return { view: 'cityFood', cityId: id };
   if (kind !== 'p' || !id) return { view: 'home' };
@@ -162,31 +163,6 @@ export function resolveItem(item, places) {
   return places.find((p) => p.requestId === item.id
     || normalizeName(p.name) === key
     || String(p.localName || '').split(' / ').some((n) => normalizeName(n) === key)) || null;
-}
-
-// 把內建旅程和手機裡自己加的內容合起來。已正式製作的旅程以內建版本為準。
-export function mergeTrips(published, local, places) {
-  const own = local.trips.filter((t) => !published.some((p) => p.id === t.id));
-  return [...published, ...own.map((t) => ({ ...t, own: true, days: [] }))].map((trip) => {
-    const days = trip.days.map((d) => ({ ...d, items: [] }));
-    const included = new Set(days.flatMap((d) => [...d.places, ...d.extra]));
-    for (const item of local.items.filter((i) => i.tripId === trip.id)) {
-      const place = resolveItem(item, places);
-      if (place && included.has(place.id)) continue;
-      let day = days.find((d) => d.date === item.day);
-      if (!day) {
-        day = item.day
-          ? { date: item.day, ...dayLabel(item.day), title: '', places: [], extra: [], items: [] }
-          : { date: '', label: '未排', weekday: '', title: '還沒排日期', places: [], extra: [], items: [] };
-        days.push(day);
-      }
-      day.items.push({ ...item, placeId: place ? place.id : null });
-    }
-    // 內建的「第幾天」照順序排前面，自己加的日期接在後面，未排的放最後。
-    const order = (d) => (d.date.startsWith('day-') ? `0${d.date.slice(4).padStart(3, '0')}` : d.date || '9999');
-    days.sort((a, b) => order(a).localeCompare(order(b)));
-    return { ...trip, days };
-  });
 }
 
 export function pendingItems(trip) {
